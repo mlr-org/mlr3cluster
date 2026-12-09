@@ -11,6 +11,25 @@ test_that("as_task_clust.data.frame works and warns on Inf", {
   expect_warning(as_task_clust(data.frame(x = c(1, Inf))), "Inf")
 })
 
+test_that("as_task_clust rejects unknown arguments", {
+  data = data.frame(x = c(1, 2), y = c(3, 4))
+  expect_error(as_task_clust(tsk("usarrests"), foo = 1), "foo")
+  expect_error(as_task_clust(data, foo = 1), "foo")
+  expect_error(as_task_clust(as.matrix(data), foo = 1), "foo")
+  expect_error(as_task_clust(as_data_backend(data), foo = 1), "foo")
+  expect_error(as_task_clust(~ x + y, data = data, foo = 1), "foo")
+})
+
+test_that("as_tasks_clust converts lists", {
+  task = tsk("usarrests")
+  tasks = as_tasks_clust(list(task, data.frame(x = c(1, 2))))
+  expect_list(tasks, types = "TaskClust", len = 2L)
+  expect_identical(tasks[[1L]], task)
+  expect_false(identical(as_tasks_clust(list(task), clone = TRUE)[[1L]], task))
+  expect_identical(as_tasks_clust(task), list(task))
+  expect_false(identical(as_tasks_clust(task, clone = TRUE)[[1L]], task))
+})
+
 test_that("as_task_clust.DataBackend works", {
   task = as_task_clust(as_data_backend(data.frame(x = c(1, 2))))
   expect_task_clust(task)

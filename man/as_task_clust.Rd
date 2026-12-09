@@ -35,9 +35,9 @@ as_task_clust(x, ...)
 
 as_tasks_clust(x, ...)
 
-\method{as_tasks_clust}{list}(x, clone = FALSE, ...)
+\method{as_tasks_clust}{list}(x, ...)
 
-\method{as_tasks_clust}{TaskClust}(x, clone = FALSE, ...)
+\method{as_tasks_clust}{TaskClust}(x, ...)
 }
 \arguments{
 \item{x}{(any)\cr

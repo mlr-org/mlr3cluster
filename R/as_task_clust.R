@@ -31,6 +31,8 @@ as_task_clust = function(x, ...) {
 #'   If `TRUE`, ensures that the returned object is not the same as the input `x`.
 #' @export
 as_task_clust.TaskClust = function(x, clone = FALSE, ...) {
+  assert_flag(clone)
+  assert_empty_ellipsis(...)
   if (clone) x$clone() else x
 }
 
@@ -61,6 +63,7 @@ as_task_clust.TaskSupervised = function(x, drop_levels = TRUE, ...) {
 #' @export
 as_task_clust.data.frame = function(x, id = deparse1(substitute(x)), label = NA_character_, ...) {
   force(id)
+  assert_empty_ellipsis(...)
 
   assert_data_frame(x, min.rows = 1L, min.cols = 1L, col.names = "unique")
   ii = which(map_lgl(keep(x, is.double), anyInfinite))
@@ -85,6 +88,7 @@ as_task_clust.matrix = function(x, id = deparse1(substitute(x)), label = NA_char
 #' @export
 as_task_clust.DataBackend = function(x, id = deparse1(substitute(x)), label = NA_character_, ...) {
   force(id)
+  assert_empty_ellipsis(...)
 
   TaskClust$new(id = id, backend = x, label = label)
 }
@@ -117,12 +121,12 @@ as_tasks_clust = function(x, ...) {
 
 #' @rdname as_task_clust
 #' @export
-as_tasks_clust.list = function(x, clone = FALSE, ...) {
-  map(x, as_task_clust, clone = clone, ...)
+as_tasks_clust.list = function(x, ...) {
+  map(x, as_task_clust, ...)
 }
 
 #' @rdname as_task_clust
 #' @export
-as_tasks_clust.TaskClust = function(x, clone = FALSE, ...) {
-  list(if (clone) x$clone() else x)
+as_tasks_clust.TaskClust = function(x, ...) {
+  list(as_task_clust(x, ...))
 }
