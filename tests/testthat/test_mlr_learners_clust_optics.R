@@ -15,7 +15,7 @@ test_that("Learner properties are respected", {
   # test on multiple paramsets
   parset_list = list(
     list(eps_cl = 25),
-    list(eps = 25, eps_cl = 20),
+    list(eps = 50, eps_cl = 20),
     list(eps_cl = 25, search = "linear"),
     list(eps_cl = 25, search = "bdtree", shrinkRule = "centroid")
   )
