@@ -58,10 +58,10 @@ as_task_clust(
 as_tasks_clust(x, ...)
 
 # S3 method for class 'list'
-as_tasks_clust(x, clone = FALSE, ...)
+as_tasks_clust(x, ...)
 
 # S3 method for class 'TaskClust'
-as_tasks_clust(x, clone = FALSE, ...)
+as_tasks_clust(x, ...)
 ```
 
 ## Arguments

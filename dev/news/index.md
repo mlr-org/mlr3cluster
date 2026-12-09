@@ -2,6 +2,18 @@
 
 ## mlr3cluster (development version)
 
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
+  now keeps `$man`, `$characteristics`, and the column labels when
+  converting a supervised task, like
+  [`mlr3::convert_task()`](https://mlr3.mlr-org.com/reference/convert_task.html).
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
+  and
+  [`as_tasks_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
+  with `clone = TRUE` now return a deep clone, so the internal
+  validation task is no longer shared with the original task.
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
+  now raises an error for unknown arguments instead of silently ignoring
+  them, like the task converters of mlr3.
 - `clust.dbscan`, `clust.optics`, and `clust.stdbscan` now support
   `search = "bdtree"` (box-decomposition tree) from dbscan 1.3.0, and
   `clust.dbscan` and `clust.optics` gain the `shrinkRule` parameter to
