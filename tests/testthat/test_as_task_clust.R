@@ -102,6 +102,16 @@ test_that("as_task_clust.TaskSupervised drops the target and keeps the roles", {
   expect_identical(generated$feature_names, c("x1", "x2"))
 })
 
+test_that("as_task_clust.TaskSupervised keeps man, characteristics, and column labels", {
+  task = tsk("iris")
+  task$labels = c(Sepal.Length = "sepal length (cm)")
+  task$characteristics = list(source = "test")
+  clust = as_task_clust(task)
+  expect_identical(clust$man, "mlr3::mlr_tasks_iris")
+  expect_identical(clust$characteristics, list(source = "test"))
+  expect_identical(clust$labels[["Sepal.Length"]], "sepal length (cm)")
+})
+
 test_that("as_task_clust.TaskSupervised converts the internal validation task", {
   task = tsk("iris")
   task$internal_valid_task = 1:10

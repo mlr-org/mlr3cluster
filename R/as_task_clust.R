@@ -43,6 +43,9 @@ as_task_clust.TaskClust = function(x, clone = FALSE, ...) {
 as_task_clust.TaskSupervised = function(x, drop_levels = TRUE, ...) {
   assert_flag(drop_levels)
   task = TaskClust$new(id = x$id, backend = x$backend, label = x$label, extra_args = x$extra_args)
+  task$man = x$man
+  task$characteristics = x$characteristics
+  task$col_info = copy(x$col_info)
   task$row_roles = x$row_roles
   roles = setdiff(intersect(names(x$col_roles), names(task$col_roles)), "target")
   task$col_roles[roles] = x$col_roles[roles]
