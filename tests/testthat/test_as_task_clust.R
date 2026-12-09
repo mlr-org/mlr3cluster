@@ -4,6 +4,19 @@ test_that("as_task_clust.TaskClust clones on request", {
   expect_false(identical(as_task_clust(task, clone = TRUE), task))
 })
 
+test_that("as_task_clust and as_tasks_clust return a deep clone", {
+  check = function(converter) {
+    task = tsk("usarrests")
+    task$internal_valid_task = 1:20
+    cloned = converter(task)
+    cloned$internal_valid_task$filter(1:5)
+    expect_identical(task$internal_valid_task$nrow, 20L)
+  }
+  check(function(x) as_task_clust(x, clone = TRUE))
+  check(function(x) as_tasks_clust(x, clone = TRUE)[[1L]])
+  check(function(x) as_tasks_clust(list(x), clone = TRUE)[[1L]])
+})
+
 test_that("as_task_clust.data.frame works and warns on Inf", {
   task = as_task_clust(data.frame(x = c(1, 2), y = c(3, 4)))
   expect_task_clust(task)

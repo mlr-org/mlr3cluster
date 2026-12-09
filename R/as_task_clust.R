@@ -33,7 +33,7 @@ as_task_clust = function(x, ...) {
 as_task_clust.TaskClust = function(x, clone = FALSE, ...) {
   assert_flag(clone)
   assert_empty_ellipsis(...)
-  if (clone) x$clone() else x
+  if (clone) x$clone(deep = TRUE) else x
 }
 
 #' @rdname as_task_clust
