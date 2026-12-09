@@ -2,6 +2,10 @@
 
 ## mlr3cluster (development version)
 
+- `clust.dbscan`, `clust.optics`, and `clust.stdbscan` now support
+  `search = "bdtree"` (box-decomposition tree) from dbscan 1.3.0, and
+  `clust.dbscan` and `clust.optics` gain the `shrinkRule` parameter to
+  control how the tree is built.
 - `clust.gmeans` now requires gmeans 0.3.0, which changed several
   defaults, and `k_max` accepts `Inf`.
 - `PredictionClust` now rejects extra data whose names collide with
@@ -332,7 +336,7 @@ CRAN release: 2026-07-10
 - `clust.ap` no longer errors when affinity propagation finds a single
   cluster.
 - `clust.bico` now reclusters the BICO coreset with k-means via
-  [`stream::DSC_TwoStage()`](https://rdrr.io/pkg/stream/man/DSC_TwoStage.html),
+  [`stream::DSC_TwoStage()`](https://michael.hahsler.net/stream/reference/DSC_TwoStage.html),
   so `k` determines the number of predicted clusters instead of
   returning the raw micro-clusters. Training warns when the coreset is
   too small to produce `k` clusters.

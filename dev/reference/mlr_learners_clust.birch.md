@@ -2,7 +2,7 @@
 
 BIRCH (balanced iterative reducing clustering using hierarchies)
 clustering. Calls
-[`stream::DSC_BIRCH()`](https://rdrr.io/pkg/stream/man/DSC_BIRCH.html)
+[`stream::DSC_BIRCH()`](https://michael.hahsler.net/stream/reference/DSC_BIRCH.html)
 from package [stream](https://CRAN.R-project.org/package=stream).
 
 ## Dictionary
