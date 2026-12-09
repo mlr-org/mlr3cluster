@@ -16,7 +16,8 @@ test_that("Learner properties are respected", {
   parset_list = list(
     list(eps = 25),
     list(eps = 25, minPts = 10L),
-    list(eps = 25, search = "linear")
+    list(eps = 25, search = "linear"),
+    list(eps = 25, search = "bdtree", shrinkRule = "centroid")
   )
 
   for (parset in parset_list) {

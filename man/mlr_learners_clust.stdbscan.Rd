@@ -38,7 +38,7 @@ lrn("clust.stdbscan")
    min_pts \tab integer \tab - \tab  \tab \eqn{[1, \infty)}{[1, Inf)} \cr
    weights \tab untyped \tab NULL \tab  \tab - \cr
    borderPoints \tab logical \tab TRUE \tab TRUE, FALSE \tab - \cr
-   search \tab character \tab kdtree \tab kdtree, linear, dist \tab - \cr
+   search \tab character \tab kdtree \tab kdtree, linear, dist, bdtree \tab - \cr
    bucketSize \tab integer \tab 10 \tab  \tab \eqn{[1, \infty)}{[1, Inf)} \cr
    splitRule \tab character \tab SUGGEST \tab STD, MIDPT, FAIR, SL_MIDPT, SL_FAIR, SUGGEST \tab - \cr
    approx \tab numeric \tab 0 \tab  \tab \eqn{[0, \infty)}{[0, Inf)} \cr

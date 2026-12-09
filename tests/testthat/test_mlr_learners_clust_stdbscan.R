@@ -33,7 +33,8 @@ test_that("Learner properties are respected", {
   parset_list = list(
     list(eps_spatial = 3, eps_temporal = 30, min_pts = 3L),
     list(eps_spatial = 3, eps_temporal = 30, min_pts = 5L),
-    list(eps_spatial = 3, eps_temporal = 30, min_pts = 3L, search = "linear")
+    list(eps_spatial = 3, eps_temporal = 30, min_pts = 3L, search = "linear"),
+    list(eps_spatial = 3, eps_temporal = 30, min_pts = 3L, search = "bdtree")
   )
 
   for (parset in parset_list) {

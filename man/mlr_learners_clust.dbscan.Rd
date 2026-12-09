@@ -34,9 +34,10 @@ lrn("clust.dbscan")
    minPts \tab integer \tab 5 \tab  \tab \eqn{[0, \infty)}{[0, Inf)} \cr
    weights \tab untyped \tab NULL \tab  \tab - \cr
    borderPoints \tab logical \tab TRUE \tab TRUE, FALSE \tab - \cr
-   search \tab character \tab kdtree \tab kdtree, linear, dist \tab - \cr
+   search \tab character \tab kdtree \tab kdtree, linear, dist, bdtree \tab - \cr
    bucketSize \tab integer \tab 10 \tab  \tab \eqn{[1, \infty)}{[1, Inf)} \cr
    splitRule \tab character \tab SUGGEST \tab STD, MIDPT, FAIR, SL_MIDPT, SL_FAIR, SUGGEST \tab - \cr
+   shrinkRule \tab character \tab suggest \tab none, simple, centroid, suggest \tab - \cr
    approx \tab numeric \tab 0 \tab  \tab \eqn{(-\infty, \infty)}{(-Inf, Inf)} \cr
 }
 }

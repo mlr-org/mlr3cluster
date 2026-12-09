@@ -32,13 +32,19 @@ LearnerClustDBSCAN = R6Class(
           custom_check = crate(function(x) check_numeric(x, null.ok = TRUE))
         ),
         borderPoints = p_lgl(default = TRUE, tags = "train"),
-        search = p_fct(c("kdtree", "linear", "dist"), default = "kdtree", tags = "train"),
-        bucketSize = p_int(1L, default = 10L, tags = "train", depends = quote(search == "kdtree")),
+        search = p_fct(c("kdtree", "linear", "dist", "bdtree"), default = "kdtree", tags = "train"),
+        bucketSize = p_int(1L, default = 10L, tags = "train", depends = quote(search %in% c("kdtree", "bdtree"))),
         splitRule = p_fct(
           c("STD", "MIDPT", "FAIR", "SL_MIDPT", "SL_FAIR", "SUGGEST"),
           default = "SUGGEST",
           tags = "train",
-          depends = quote(search == "kdtree")
+          depends = quote(search %in% c("kdtree", "bdtree"))
+        ),
+        shrinkRule = p_fct(
+          c("none", "simple", "centroid", "suggest"),
+          default = "suggest",
+          tags = "train",
+          depends = quote(search == "bdtree")
         ),
         approx = p_dbl(default = 0, tags = "train")
       )
