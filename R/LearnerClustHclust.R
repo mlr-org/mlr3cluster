@@ -91,21 +91,7 @@ LearnerClustHclust = R6Class(
     },
 
     .predict = function(task) {
-      pv = self$param_set$get_values(tags = "predict")
-      # `cutree` cuts the training tree, so `k` is bounded by the number of training observations
-      n = length(self$model$order)
-      if (pv$k > n) {
-        error_input("`k` needs to be between 1 and %i.", n)
-      }
-
-      warn_prediction_useless(self$id)
-      partition = invoke(
-        stats::cutree,
-        tree = self$model,
-        .args = self$param_set$get_values(tags = c("train", "cutree"))
-      )
-
-      list(partition = partition)
+      predict_cutree(self)
     }
   )
 )

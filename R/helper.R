@@ -53,6 +53,17 @@ warn_prediction_useless = function(id) {
   warning_input("Learner '%s' doesn't predict on new data and predictions may not make sense on new data.", id)
 }
 
+predict_cutree = function(learner) {
+  k = learner$param_set$get_values(tags = "predict")$k
+  tree = learner$model
+  n = length(tree$order)
+  if (k > n) {
+    error_input("`k` needs to be between 1 and %i.", n)
+  }
+  warn_prediction_useless(learner$id)
+  list(partition = stats::cutree(tree, k = k))
+}
+
 assert_prediction_count = function(actual, expected, type) {
   if (actual != expected) {
     if (actual < expected) {

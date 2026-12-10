@@ -36,3 +36,11 @@ test_that("predict validates k against the training size", {
   learner$param_set$values$k = task$nrow + 1L
   expect_error(learner$predict(task), sprintf("between 1 and %i", task$nrow))
 })
+
+test_that("predict cuts the fitted tree at the current k", {
+  task = tsk("usarrests")
+  learner = lrn("clust.hclust", k = 2L)$train(task)
+  learner$param_set$values$k = 3L
+  prediction = suppressWarnings(learner$predict(task))
+  expect_equal(prediction$partition, unname(stats::cutree(learner$model, k = 3L)))
+})
