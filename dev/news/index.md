@@ -23,6 +23,7 @@
 - `PredictionClust` now rejects extra data whose names collide with
   reserved prediction columns, which previously broke
   [`as.data.table()`](https://rdrr.io/pkg/data.table/man/as.data.table.html).
+- `tgen("blobs")$plot()` now checks that `n` is a positive count.
 
 ## mlr3cluster 0.7.0
 
