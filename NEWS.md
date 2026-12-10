@@ -6,6 +6,7 @@
 * `clust.dbscan`, `clust.optics`, and `clust.stdbscan` now support `search = "bdtree"` (box-decomposition tree) from dbscan 1.3.0, and `clust.dbscan` and `clust.optics` gain the `shrinkRule` parameter to control how the tree is built.
 * `clust.gmeans` now requires gmeans 0.3.0, which changed several defaults, and `k_max` accepts `Inf`.
 * `PredictionClust` now rejects extra data whose names collide with reserved prediction columns, which previously broke `as.data.table()`.
+* `tgen("blobs")$plot()` now checks that `n` is a positive count.
 
 # mlr3cluster 0.7.0
 

@@ -61,6 +61,7 @@ TaskGeneratorBlobs = R6Class(
     #' @param ... (any)\cr
     #'   Additional arguments passed to [graphics::plot()].
     plot = function(n = 200L, pch = 19L, ...) {
+      n = assert_count(n, positive = TRUE, coerce = TRUE)
       obj = private$.generate_obj(n)
       if (ncol(obj$x) < 2L) {
         error_input("Plotting requires at least 2 dimensions, but 'd' is %i", ncol(obj$x))

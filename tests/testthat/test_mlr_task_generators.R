@@ -52,6 +52,8 @@ test_that("blobs generator plot", {
   expect_no_error(plot(tgen("blobs"), n = 50L))
   expect_no_error(tgen("blobs", d = 3L)$plot(n = 50L))
   expect_error(tgen("blobs", d = 1L)$plot(n = 50L), "at least 2 dimensions")
+  expect_error(tgen("blobs")$plot(n = 0L), "n")
+  expect_error(tgen("blobs")$plot(n = -1L), "n")
 })
 
 test_that("clust task generators do not shadow generators of mlr3", {
