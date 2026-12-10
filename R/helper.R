@@ -54,14 +54,14 @@ warn_prediction_useless = function(id) {
 }
 
 predict_cutree = function(learner) {
-  k = learner$param_set$get_values(tags = "predict")$k
+  pv = learner$param_set$get_values(tags = c("predict", "cutree"))
   tree = learner$model
   n = length(tree$order)
-  if (k > n) {
+  if (pv$k > n) {
     error_input("`k` needs to be between 1 and %i.", n)
   }
   warn_prediction_useless(learner$id)
-  list(partition = stats::cutree(tree, k = k))
+  list(partition = invoke(stats::cutree, tree = tree, .args = pv))
 }
 
 assert_prediction_count = function(actual, expected, type) {
