@@ -69,7 +69,7 @@ test_that("as_task_clust.matrix requires column names", {
   expect_error(as_task_clust(matrix(1:4, ncol = 2L)), "colnames")
 })
 
-test_that("as_task_clust.TaskSupervised drops the target and keeps the roles", {
+test_that("as_task_clust.Task drops the target and keeps the roles", {
   task = tsk("iris")
   task$row_roles$use = 1:100
   task$col_roles$feature = c("Sepal.Length", "Sepal.Width")
@@ -102,7 +102,19 @@ test_that("as_task_clust.TaskSupervised drops the target and keeps the roles", {
   expect_identical(generated$feature_names, c("x1", "x2"))
 })
 
-test_that("as_task_clust.TaskSupervised keeps man, characteristics, and column labels", {
+test_that("as_task_clust.Task converts an unsupervised task", {
+  task = as_task_unsupervised(datasets::USArrests, id = "arrests")
+  task$row_roles$use = 1:20
+  task$col_roles$feature = c("Murder", "Assault")
+  clust = as_task_clust(task)
+  expect_task_clust(clust)
+  expect_identical(clust$id, "arrests")
+  expect_identical(clust$feature_names, c("Murder", "Assault"))
+  expect_identical(clust$row_ids, 1:20)
+  expect_error(as_task_clust(task, foo = 1L), "foo")
+})
+
+test_that("as_task_clust.Task keeps man, characteristics, and column labels", {
   task = tsk("iris")
   task$labels = c(Sepal.Length = "sepal length (cm)")
   task$characteristics = list(source = "test")
@@ -112,7 +124,7 @@ test_that("as_task_clust.TaskSupervised keeps man, characteristics, and column l
   expect_identical(clust$labels[["Sepal.Length"]], "sepal length (cm)")
 })
 
-test_that("as_task_clust.TaskSupervised converts the internal validation task", {
+test_that("as_task_clust.Task converts the internal validation task", {
   task = tsk("iris")
   task$internal_valid_task = 1:10
   clust = as_task_clust(task)

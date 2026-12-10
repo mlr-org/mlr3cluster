@@ -7,8 +7,8 @@
 #' 1. [TaskClust]: returns the object as-is, possibly cloned.
 #' 2. [`formula`], [data.frame()], [matrix()], and [mlr3::DataBackend]: provides an alternative to the
 #'    constructor of [TaskClust].
-#' 3. [mlr3::TaskSupervised] (e.g., [mlr3::TaskClassif] or [mlr3::TaskRegr]): converts the task to a [TaskClust]
-#'    by dropping the target, analogous to [mlr3::convert_task()].
+#' 3. Any other [mlr3::Task] (e.g., [mlr3::TaskClassif], [mlr3::TaskRegr], or [mlr3::TaskUnsupervised]):
+#'    converts the task to a [TaskClust], dropping the target if there is one.
 #'
 #' @inheritParams mlr3::as_task
 #'
@@ -38,10 +38,12 @@ as_task_clust.TaskClust = function(x, clone = FALSE, ...) {
 
 #' @rdname as_task_clust
 #' @param drop_levels (`logical(1)`)\cr
-#'   If `TRUE`, drops unused levels of factor columns, as in [mlr3::convert_task()].
+#'   If `TRUE`, drops unused levels of all factor columns.
+#'   Note that [mlr3::convert_task()] only drops unused levels of the target.
 #' @export
-as_task_clust.TaskSupervised = function(x, drop_levels = TRUE, ...) {
+as_task_clust.Task = function(x, drop_levels = TRUE, ...) {
   assert_flag(drop_levels)
+  assert_empty_ellipsis(...)
   task = TaskClust$new(id = x$id, backend = x$backend, label = x$label, extra_args = x$extra_args)
   task$man = x$man
   task$characteristics = x$characteristics

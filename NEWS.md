@@ -2,6 +2,7 @@
 
 * `as_task_clust()` now keeps `$man`, `$characteristics`, and the column labels when converting a supervised task, like `mlr3::convert_task()`.
 * `as_task_clust()` and `as_tasks_clust()` with `clone = TRUE` now return a deep clone, so the internal validation task is no longer shared with the original task.
+* `as_task_clust()` now converts any task, including a plain `TaskUnsupervised`, to a `TaskClust`.
 * `as_task_clust()` now raises an error for unknown arguments instead of silently ignoring them, like the task converters of mlr3.
 * `clust.dbscan`, `clust.optics`, and `clust.stdbscan` now support `search = "bdtree"` (box-decomposition tree) from dbscan 1.3.0, and `clust.dbscan` and `clust.optics` gain the `shrinkRule` parameter to control how the tree is built.
 * `clust.gmeans` now requires gmeans 0.3.0, which changed several defaults, and `k_max` accepts `Inf`.

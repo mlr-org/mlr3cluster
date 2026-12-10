@@ -3,7 +3,7 @@
 \name{as_task_clust}
 \alias{as_task_clust}
 \alias{as_task_clust.TaskClust}
-\alias{as_task_clust.TaskSupervised}
+\alias{as_task_clust.Task}
 \alias{as_task_clust.data.frame}
 \alias{as_task_clust.matrix}
 \alias{as_task_clust.DataBackend}
@@ -17,7 +17,7 @@ as_task_clust(x, ...)
 
 \method{as_task_clust}{TaskClust}(x, clone = FALSE, ...)
 
-\method{as_task_clust}{TaskSupervised}(x, drop_levels = TRUE, ...)
+\method{as_task_clust}{Task}(x, drop_levels = TRUE, ...)
 
 \method{as_task_clust}{data.frame}(x, id = deparse1(substitute(x)), label = NA_character_, ...)
 
@@ -50,7 +50,8 @@ Additional arguments.}
 If \code{TRUE}, ensures that the returned object is not the same as the input \code{x}.}
 
 \item{drop_levels}{(\code{logical(1)})\cr
-If \code{TRUE}, drops unused levels of factor columns, as in \code{\link[mlr3:convert_task]{mlr3::convert_task()}}.}
+If \code{TRUE}, drops unused levels of all factor columns.
+Note that \code{\link[mlr3:convert_task]{mlr3::convert_task()}} only drops unused levels of the target.}
 
 \item{id}{(\code{character(1)})\cr
 Id for the new task.
@@ -72,8 +73,8 @@ This is a S3 generic, specialized for at least the following objects:
 \item \link{TaskClust}: returns the object as-is, possibly cloned.
 \item \code{\link{formula}}, \code{\link[=data.frame]{data.frame()}}, \code{\link[=matrix]{matrix()}}, and \link[mlr3:DataBackend]{mlr3::DataBackend}: provides an alternative to the
 constructor of \link{TaskClust}.
-\item \link[mlr3:TaskSupervised]{mlr3::TaskSupervised} (e.g., \link[mlr3:TaskClassif]{mlr3::TaskClassif} or \link[mlr3:TaskRegr]{mlr3::TaskRegr}): converts the task to a \link{TaskClust}
-by dropping the target, analogous to \code{\link[mlr3:convert_task]{mlr3::convert_task()}}.
+\item Any other \link[mlr3:Task]{mlr3::Task} (e.g., \link[mlr3:TaskClassif]{mlr3::TaskClassif}, \link[mlr3:TaskRegr]{mlr3::TaskRegr}, or \link[mlr3:TaskUnsupervised]{mlr3::TaskUnsupervised}):
+converts the task to a \link{TaskClust}, dropping the target if there is one.
 }
 }
 \examples{
