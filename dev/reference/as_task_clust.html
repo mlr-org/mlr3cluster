@@ -10,16 +10,16 @@ This is a S3 generic, specialized for at least the following objects:
 TaskClust: returns the object as-is, possibly cloned.
 formula, data.frame(), matrix(), and mlr3::DataBackend: provides an alternative to the
 constructor of TaskClust.
-mlr3::TaskSupervised (e.g., mlr3::TaskClassif or mlr3::TaskRegr): converts the task to a TaskClust
-by dropping the target, analogous to mlr3::convert_task().
+Any other mlr3::Task (e.g., mlr3::TaskClassif, mlr3::TaskRegr, or mlr3::TaskUnsupervised):
+converts the task to a TaskClust, dropping the target if there is one.
 
 "><meta property="og:description" content="Convert object to a TaskClust or a list of TaskClust.
 This is a S3 generic, specialized for at least the following objects:
 TaskClust: returns the object as-is, possibly cloned.
 formula, data.frame(), matrix(), and mlr3::DataBackend: provides an alternative to the
 constructor of TaskClust.
-mlr3::TaskSupervised (e.g., mlr3::TaskClassif or mlr3::TaskRegr): converts the task to a TaskClust
-by dropping the target, analogous to mlr3::convert_task().
+Any other mlr3::Task (e.g., mlr3::TaskClassif, mlr3::TaskRegr, or mlr3::TaskUnsupervised):
+converts the task to a TaskClust, dropping the target if there is one.
 
 "><meta property="og:image" content="https://mlr3cluster.mlr-org.com/logo.svg"><meta name="robots" content="noindex"></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -69,8 +69,8 @@ by dropping the target, analogous to mlr3::convert_task().
 This is a S3 generic, specialized for at least the following objects:</p><ol><li><p><a href="TaskClust.html">TaskClust</a>: returns the object as-is, possibly cloned.</p></li>
 <li><p><code><a href="https://rdrr.io/r/stats/formula.html" class="external-link">formula</a></code>, <code><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame()</a></code>, <code><a href="https://rdrr.io/r/base/matrix.html" class="external-link">matrix()</a></code>, and <a href="https://mlr3.mlr-org.com/reference/DataBackend.html" class="external-link">mlr3::DataBackend</a>: provides an alternative to the
 constructor of <a href="TaskClust.html">TaskClust</a>.</p></li>
-<li><p><a href="https://mlr3.mlr-org.com/reference/TaskSupervised.html" class="external-link">mlr3::TaskSupervised</a> (e.g., <a href="https://mlr3.mlr-org.com/reference/TaskClassif.html" class="external-link">mlr3::TaskClassif</a> or <a href="https://mlr3.mlr-org.com/reference/TaskRegr.html" class="external-link">mlr3::TaskRegr</a>): converts the task to a <a href="TaskClust.html">TaskClust</a>
-by dropping the target, analogous to <code><a href="https://mlr3.mlr-org.com/reference/convert_task.html" class="external-link">mlr3::convert_task()</a></code>.</p></li>
+<li><p>Any other <a href="https://mlr3.mlr-org.com/reference/Task.html" class="external-link">mlr3::Task</a> (e.g., <a href="https://mlr3.mlr-org.com/reference/TaskClassif.html" class="external-link">mlr3::TaskClassif</a>, <a href="https://mlr3.mlr-org.com/reference/TaskRegr.html" class="external-link">mlr3::TaskRegr</a>, or <a href="https://mlr3.mlr-org.com/reference/TaskUnsupervised.html" class="external-link">mlr3::TaskUnsupervised</a>):
+converts the task to a <a href="TaskClust.html">TaskClust</a>, dropping the target if there is one.</p></li>
 </ol></div>
 
     <div class="section level2">
@@ -80,7 +80,7 @@ by dropping the target, analogous to <code><a href="https://mlr3.mlr-org.com/ref
 <span><span class="co"># S3 method for class 'TaskClust'</span></span>
 <span><span class="fu">as_task_clust</span><span class="op">(</span><span class="va">x</span>, clone <span class="op">=</span> <span class="cn">FALSE</span>, <span class="va">...</span><span class="op">)</span></span>
 <span></span>
-<span><span class="co"># S3 method for class 'TaskSupervised'</span></span>
+<span><span class="co"># S3 method for class 'Task'</span></span>
 <span><span class="fu">as_task_clust</span><span class="op">(</span><span class="va">x</span>, drop_levels <span class="op">=</span> <span class="cn">TRUE</span>, <span class="va">...</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># S3 method for class 'data.frame'</span></span>
@@ -131,7 +131,8 @@ If <code>TRUE</code>, ensures that the returned object is not the same as the in
 
 <dt id="arg-drop-levels">drop_levels<a class="anchor" aria-label="anchor" href="#arg-drop-levels"></a></dt>
 <dd><p>(<code>logical(1)</code>)<br>
-If <code>TRUE</code>, drops unused levels of factor columns, as in <code><a href="https://mlr3.mlr-org.com/reference/convert_task.html" class="external-link">mlr3::convert_task()</a></code>.</p></dd>
+If <code>TRUE</code>, drops unused levels of all factor columns.
+Note that <code><a href="https://mlr3.mlr-org.com/reference/convert_task.html" class="external-link">mlr3::convert_task()</a></code> only drops unused levels of the target.</p></dd>
 
 
 <dt id="arg-id">id<a class="anchor" aria-label="anchor" href="#arg-id"></a></dt>

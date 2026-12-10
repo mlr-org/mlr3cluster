@@ -54,6 +54,8 @@
 <li>
 <code><a href="../reference/as_task_clust.html">as_task_clust()</a></code> and <code><a href="../reference/as_task_clust.html">as_tasks_clust()</a></code> with <code>clone = TRUE</code> now return a deep clone, so the internal validation task is no longer shared with the original task.</li>
 <li>
+<code><a href="../reference/as_task_clust.html">as_task_clust()</a></code> now converts any task, including a plain <code>TaskUnsupervised</code>, to a <code>TaskClust</code>.</li>
+<li>
 <code><a href="../reference/as_task_clust.html">as_task_clust()</a></code> now raises an error for unknown arguments instead of silently ignoring them, like the task converters of mlr3.</li>
 <li>
 <code>clust.dbscan</code>, <code>clust.optics</code>, and <code>clust.stdbscan</code> now support <code>search = "bdtree"</code> (box-decomposition tree) from dbscan 1.3.0, and <code>clust.dbscan</code> and <code>clust.optics</code> gain the <code>shrinkRule</code> parameter to control how the tree is built.</li>

@@ -16,15 +16,15 @@ This is a S3 generic, specialized for at least the following objects:
     provides an alternative to the constructor of
     [TaskClust](https://mlr3cluster.mlr-org.com/dev/reference/TaskClust.md).
 
-3.  [mlr3::TaskSupervised](https://mlr3.mlr-org.com/reference/TaskSupervised.html)
+3.  Any other [mlr3::Task](https://mlr3.mlr-org.com/reference/Task.html)
     (e.g.,
-    [mlr3::TaskClassif](https://mlr3.mlr-org.com/reference/TaskClassif.html)
+    [mlr3::TaskClassif](https://mlr3.mlr-org.com/reference/TaskClassif.html),
+    [mlr3::TaskRegr](https://mlr3.mlr-org.com/reference/TaskRegr.html),
     or
-    [mlr3::TaskRegr](https://mlr3.mlr-org.com/reference/TaskRegr.html)):
+    [mlr3::TaskUnsupervised](https://mlr3.mlr-org.com/reference/TaskUnsupervised.html)):
     converts the task to a
-    [TaskClust](https://mlr3cluster.mlr-org.com/dev/reference/TaskClust.md)
-    by dropping the target, analogous to
-    [`mlr3::convert_task()`](https://mlr3.mlr-org.com/reference/convert_task.html).
+    [TaskClust](https://mlr3cluster.mlr-org.com/dev/reference/TaskClust.md),
+    dropping the target if there is one.
 
 ## Usage
 
@@ -34,7 +34,7 @@ as_task_clust(x, ...)
 # S3 method for class 'TaskClust'
 as_task_clust(x, clone = FALSE, ...)
 
-# S3 method for class 'TaskSupervised'
+# S3 method for class 'Task'
 as_task_clust(x, drop_levels = TRUE, ...)
 
 # S3 method for class 'data.frame'
@@ -85,8 +85,9 @@ as_tasks_clust(x, ...)
 - drop_levels:
 
   (`logical(1)`)  
-  If `TRUE`, drops unused levels of factor columns, as in
-  [`mlr3::convert_task()`](https://mlr3.mlr-org.com/reference/convert_task.html).
+  If `TRUE`, drops unused levels of all factor columns. Note that
+  [`mlr3::convert_task()`](https://mlr3.mlr-org.com/reference/convert_task.html)
+  only drops unused levels of the target.
 
 - id:
 
