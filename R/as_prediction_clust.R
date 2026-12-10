@@ -52,12 +52,16 @@ as_prediction_clust.data.frame = function(x, ...) {
 
   prob = if (length(prob_cols) > 0L) {
     prob = as.matrix(x[, prob_cols, with = FALSE])
-    cn = colnames(prob)
-    colnames(prob) = substr(cn, 6L, nchar(cn))
+    colnames(prob) = substring(prob_cols, 6L)
     prob
   }
   extra = if (length(extra_cols) > 0L) as.list(x[, extra_cols, with = FALSE])
 
-  args = x[, setdiff(names(x), c(prob_cols, extra_cols)), with = FALSE]
-  invoke(PredictionClust$new, prob = prob, extra = extra, .args = args)
+  PredictionClust$new(
+    row_ids = x$row_ids,
+    partition = x$partition,
+    prob = prob,
+    weights = x[["weights"]],
+    extra = extra
+  )
 }

@@ -84,8 +84,10 @@ test_that("as_prediction_clust", {
   expect_matrix(p3$prob, nrows = 3L, ncols = 2L)
 
   # columns not prefixed with 'prob.' are stored as extra data
-  p4 = as_prediction_clust(data.frame(row_ids = 1L, partition = 1L, dist = 0.5))
-  expect_identical(p4$extra, list(dist = 0.5))
+  p4 = as_prediction_clust(data.frame(row_ids = 1L, partition = 12L, prob.12 = 1, weights_raw = 0.5))
+  expect_identical(colnames(p4$prob), "12")
+  expect_null(p4$weights)
+  expect_identical(p4$extra, list(weights_raw = 0.5))
 })
 
 test_that("as_prediction_clust() coerces a whole-numbered partition to integer", {
