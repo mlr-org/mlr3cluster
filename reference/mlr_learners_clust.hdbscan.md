@@ -1,12 +1,8 @@
 # HDBSCAN Clustering Learner
 
 HDBSCAN (hierarchical DBSCAN) clustering. Calls
-[`dbscan::hdbscan()`](http://michael.hahsler.net/dbscan/reference/hdbscan.md)
+[`dbscan::hdbscan()`](https://michael.hahsler.net/dbscan/reference/hdbscan.html)
 from package [dbscan](https://CRAN.R-project.org/package=dbscan).
-
-The `minPts` parameter is set to 5 by default since
-[`dbscan::hdbscan()`](http://michael.hahsler.net/dbscan/reference/hdbscan.md)
-doesn't have a default value for the minimum size of clusters.
 
 ## Dictionary
 
@@ -37,7 +33,8 @@ or with the associated sugar function
 |                           |         |         |             |                       |
 |---------------------------|---------|---------|-------------|-----------------------|
 | Id                        | Type    | Default | Levels      | Range                 |
-| minPts                    | integer | \-      |             | \\\[2, \infty)\\      |
+| minPts                    | integer | 5       |             | \\\[2, \infty)\\      |
+| min_cluster_size          | integer | \-      |             | \\\[1, \infty)\\      |
 | cluster_selection_epsilon | numeric | 0       |             | \\(-\infty, \infty)\\ |
 | gen_hdbscan_tree          | logical | FALSE   | TRUE, FALSE | \-                    |
 | gen_simplified_tree       | logical | FALSE   | TRUE, FALSE | \-                    |
@@ -141,7 +138,7 @@ Other Learner:
 
   (`hdbscan`)  
   The fitted model returned by
-  [`dbscan::hdbscan()`](http://michael.hahsler.net/dbscan/reference/hdbscan.md).
+  [`dbscan::hdbscan()`](https://michael.hahsler.net/dbscan/reference/hdbscan.html).
 
 ## Methods
 
@@ -201,7 +198,7 @@ print(learner)
 #> 
 #> ── <LearnerClustHDBSCAN> (clust.hdbscan): HDBSCAN ──────────────────────────────
 #> • Model: -
-#> • Parameters: minPts=5
+#> • Parameters: list()
 #> • Packages: mlr3, mlr3cluster, and dbscan
 #> • Predict Types: [partition]
 #> • Feature Types: logical, integer, and numeric
@@ -222,7 +219,7 @@ print(learner$native_model)
 #> The clustering contains 3 cluster(s) and 13 noise points.
 #> 
 #>  0  1  2  3 
-#> 13 17 11  9 
+#> 13  9 11 17 
 #> 
 #> Available fields: cluster, minPts, coredist, cluster_scores,
 #>                   membership_prob, outlier_scores, hc

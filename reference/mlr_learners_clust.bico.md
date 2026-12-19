@@ -2,15 +2,15 @@
 
 BICO (fast computation of k-means coresets in a data stream) clustering.
 Calls
-[`stream::DSC_BICO()`](https://rdrr.io/pkg/stream/man/DSC_BICO.html)
+[`stream::DSC_BICO()`](https://michael.hahsler.net/stream/reference/DSC_BICO.html)
 from package [stream](https://CRAN.R-project.org/package=stream).
 
-[`stream::DSC_BICO()`](https://rdrr.io/pkg/stream/man/DSC_BICO.html)
+[`stream::DSC_BICO()`](https://michael.hahsler.net/stream/reference/DSC_BICO.html)
 only computes the coreset (micro-clusters), so the coreset is
 reclustered with k-means via
-[`stream::DSC_TwoStage()`](https://rdrr.io/pkg/stream/man/DSC_TwoStage.html)
+[`stream::DSC_TwoStage()`](https://michael.hahsler.net/stream/reference/DSC_TwoStage.html)
 and
-[`stream::DSC_Kmeans()`](https://rdrr.io/pkg/stream/man/DSC_Kmeans.html)
+[`stream::DSC_Kmeans()`](https://michael.hahsler.net/stream/reference/DSC_Kmeans.html)
 to obtain the final partition with `k` clusters.
 
 ## Dictionary

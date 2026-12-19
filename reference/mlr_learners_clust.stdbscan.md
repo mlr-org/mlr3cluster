@@ -44,7 +44,7 @@ or with the associated sugar function
 | min_pts | integer | \- |  | \\\[1, \infty)\\ |
 | weights | untyped | NULL |  | \- |
 | borderPoints | logical | TRUE | TRUE, FALSE | \- |
-| search | character | kdtree | kdtree, linear, dist | \- |
+| search | character | kdtree | kdtree, linear, dist, bdtree | \- |
 | bucketSize | integer | 10 |  | \\\[1, \infty)\\ |
 | splitRule | character | SUGGEST | STD, MIDPT, FAIR, SL_MIDPT, SL_FAIR, SUGGEST | \- |
 | approx | numeric | 0 |  | \\\[0, \infty)\\ |

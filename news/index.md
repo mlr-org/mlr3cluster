@@ -1,5 +1,56 @@
 # Changelog
 
+## mlr3cluster 0.8.0
+
+### Breaking changes
+
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/reference/as_task_clust.md)
+  now raises an error for unknown arguments instead of silently ignoring
+  them.
+- `clust.gmeans` now requires gmeans 0.3.0, which changed several
+  defaults, and `k_max` accepts `Inf`.
+- `PredictionClust` now requires the columns of the probability matrix
+  to have unique names. Duplicated names previously broke
+  [`as.data.table()`](https://rdrr.io/pkg/data.table/man/as.data.table.html),
+  and unnamed columns were labeled by position.
+
+### New features
+
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/reference/as_task_clust.md)
+  now converts any task, including a plain `TaskUnsupervised`, to a
+  `TaskClust`.
+- `clust.dbscan`, `clust.optics`, and `clust.stdbscan` now support
+  `search = "bdtree"` (box-decomposition tree) from dbscan 1.3.0, and
+  `clust.dbscan` and `clust.optics` gain the `shrinkRule` parameter to
+  control how the tree is built.
+- `clust.hdbscan` gains the `min_cluster_size` parameter from dbscan
+  1.3.1, and `minPts` is no longer set on construction since
+  [`dbscan::hdbscan()`](https://michael.hahsler.net/dbscan/reference/hdbscan.html)
+  now defaults to 5 itself.
+
+### Other improvements
+
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/reference/as_task_clust.md)
+  now keeps `$man`, `$characteristics`, and the column labels when
+  converting a supervised task.
+- `tgen("blobs")$plot()` now checks that `n` is a positive count.
+
+### Bug fixes
+
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/reference/as_task_clust.md)
+  and
+  [`as_tasks_clust()`](https://mlr3cluster.mlr-org.com/reference/as_task_clust.md)
+  with `clone = TRUE` now return a deep clone, so the internal
+  validation task is no longer shared with the original task.
+- `PredictionClust` objects combined with
+  [`c()`](https://rdrr.io/r/base/c.html) now have the columns of their
+  probability matrices aligned by cluster label instead of by position,
+  and combining predictions with different cluster labels raises an
+  error.
+- `PredictionClust` now rejects extra data whose names collide with
+  reserved prediction columns, which previously broke
+  [`as.data.table()`](https://rdrr.io/pkg/data.table/man/as.data.table.html).
+
 ## mlr3cluster 0.7.0
 
 CRAN release: 2026-10-17
@@ -280,7 +331,7 @@ CRAN release: 2026-08-21
   `p` to be greater than 0, matching
   [`stats::dist()`](https://rdrr.io/r/stats/dist.html).
 - `clust.hdbscan` now requires `minPts >= 2`, matching
-  [`dbscan::hdbscan()`](http://michael.hahsler.net/dbscan/reference/hdbscan.md).
+  [`dbscan::hdbscan()`](https://michael.hahsler.net/dbscan/reference/hdbscan.html).
   Smaller values now fail when set rather than during training.
 - `clust.kcca` now validates `initcent` as a single string and documents
   its default as `"randomcent"`. Invalid values now fail when set rather
@@ -324,7 +375,7 @@ CRAN release: 2026-07-10
 - `clust.ap` no longer errors when affinity propagation finds a single
   cluster.
 - `clust.bico` now reclusters the BICO coreset with k-means via
-  [`stream::DSC_TwoStage()`](https://rdrr.io/pkg/stream/man/DSC_TwoStage.html),
+  [`stream::DSC_TwoStage()`](https://michael.hahsler.net/stream/reference/DSC_TwoStage.html),
   so `k` determines the number of predicted clusters instead of
   returning the raw micro-clusters. Training warns when the coreset is
   too small to produce `k` clusters.

@@ -82,11 +82,11 @@ Creates a new instance of this
   ([`matrix()`](https://rdrr.io/r/base/matrix.html) \| `NULL`)  
   Numeric matrix of cluster membership probabilities with one column for
   each cluster and one row for each observation. Columns must be named
-  with cluster numbers, row names are automatically removed. If `prob`
-  is provided, but `partition` is not, the cluster memberships are
-  calculated from the probabilities: each observation is assigned the
-  cluster label (column name) of its most probable cluster, with ties
-  broken by the first maximum.
+  with unique cluster numbers, row names are automatically removed. If
+  `prob` is provided, but `partition` is not, the cluster memberships
+  are calculated from the probabilities: each observation is assigned
+  the cluster label (column name) of its most probable cluster, with
+  ties broken by the first maximum.
 
 - `weights`:
 
@@ -103,8 +103,10 @@ Creates a new instance of this
 
 - `extra`:
 
-  ([`list()`](https://rdrr.io/r/base/list.html))  
-  List of extra data to be stored in the prediction object.
+  (named [`list()`](https://rdrr.io/r/base/list.html))  
+  Additional per-observation data to be stored in the prediction object.
+  Each element must be a vector with the same length as `row_ids`. See
+  the `$extra` field for details.
 
 - `raw`:
 

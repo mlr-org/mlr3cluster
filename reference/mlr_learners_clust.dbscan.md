@@ -2,7 +2,7 @@
 
 DBSCAN (density-based spatial clustering of applications with noise)
 clustering. Calls
-[`dbscan::dbscan()`](http://michael.hahsler.net/dbscan/reference/dbscan.md)
+[`dbscan::dbscan()`](https://michael.hahsler.net/dbscan/reference/dbscan.html)
 from package [dbscan](https://CRAN.R-project.org/package=dbscan).
 
 ## Dictionary
@@ -38,9 +38,10 @@ or with the associated sugar function
 | minPts | integer | 5 |  | \\\[0, \infty)\\ |
 | weights | untyped | NULL |  | \- |
 | borderPoints | logical | TRUE | TRUE, FALSE | \- |
-| search | character | kdtree | kdtree, linear, dist | \- |
+| search | character | kdtree | kdtree, linear, dist, bdtree | \- |
 | bucketSize | integer | 10 |  | \\\[1, \infty)\\ |
 | splitRule | character | SUGGEST | STD, MIDPT, FAIR, SL_MIDPT, SL_FAIR, SUGGEST | \- |
+| shrinkRule | character | suggest | none, simple, centroid, suggest | \- |
 | approx | numeric | 0 |  | \\(-\infty, \infty)\\ |
 
 ## References
@@ -141,7 +142,7 @@ Other Learner:
 
   (`dbscan_fast`)  
   The fitted model returned by
-  [`dbscan::dbscan()`](http://michael.hahsler.net/dbscan/reference/dbscan.md).
+  [`dbscan::dbscan()`](https://michael.hahsler.net/dbscan/reference/dbscan.html).
 
 ## Methods
 

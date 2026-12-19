@@ -2,7 +2,7 @@
 
 OPTICS (ordering points to identify the clustering structure)
 clustering. Calls
-[`dbscan::optics()`](http://michael.hahsler.net/dbscan/reference/optics.md)
+[`dbscan::optics()`](https://michael.hahsler.net/dbscan/reference/optics.html)
 from package [dbscan](https://CRAN.R-project.org/package=dbscan).
 
 ## Dictionary
@@ -36,9 +36,10 @@ or with the associated sugar function
 | Id | Type | Default | Levels | Range |
 | eps | numeric | Inf |  | \\\[0, \infty)\\ |
 | minPts | integer | 5 |  | \\\[1, \infty)\\ |
-| search | character | kdtree | kdtree, linear, dist | \- |
+| search | character | kdtree | kdtree, linear, dist, bdtree | \- |
 | bucketSize | integer | 10 |  | \\\[1, \infty)\\ |
 | splitRule | character | SUGGEST | STD, MIDPT, FAIR, SL_MIDPT, SL_FAIR, SUGGEST | \- |
+| shrinkRule | character | suggest | none, simple, centroid, suggest | \- |
 | approx | numeric | 0 |  | \\\[0, \infty)\\ |
 | eps_cl | numeric | \- |  | \\\[0, \infty)\\ |
 
@@ -140,9 +141,9 @@ Other Learner:
 
   (`optics`)  
   The fitted model returned by
-  [`dbscan::optics()`](http://michael.hahsler.net/dbscan/reference/optics.md),
+  [`dbscan::optics()`](https://michael.hahsler.net/dbscan/reference/optics.html),
   with the clustering extracted by
-  [`dbscan::extractDBSCAN()`](http://michael.hahsler.net/dbscan/reference/optics.md).
+  [`dbscan::extractDBSCAN()`](https://michael.hahsler.net/dbscan/reference/optics.html).
 
 ## Methods
 
