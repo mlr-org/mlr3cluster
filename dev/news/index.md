@@ -2,31 +2,48 @@
 
 ## mlr3cluster (development version)
 
+## mlr3cluster 0.8.0
+
+### Breaking changes
+
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
+  now raises an error for unknown arguments instead of silently ignoring
+  them.
+- `clust.gmeans` now requires gmeans 0.3.0, which changed several
+  defaults, and `k_max` accepts `Inf`.
+- `PredictionClust` now requires the columns of the probability matrix
+  to have unique names. Duplicated names previously broke
+  [`as.data.table()`](https://rdrr.io/pkg/data.table/man/as.data.table.html),
+  and unnamed columns were labeled by position.
+
+### New features
+
+- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
+  now converts any task, including a plain `TaskUnsupervised`, to a
+  `TaskClust`.
+- `clust.dbscan`, `clust.optics`, and `clust.stdbscan` now support
+  `search = "bdtree"` (box-decomposition tree) from dbscan 1.3.0, and
+  `clust.dbscan` and `clust.optics` gain the `shrinkRule` parameter to
+  control how the tree is built.
+- `clust.hdbscan` gains the `min_cluster_size` parameter from dbscan
+  1.3.1, and `minPts` is no longer set on construction since
+  [`dbscan::hdbscan()`](https://michael.hahsler.net/dbscan/reference/hdbscan.html)
+  now defaults to 5 itself.
+
+### Other improvements
+
 - [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
   now keeps `$man`, `$characteristics`, and the column labels when
-  converting a supervised task, like
-  [`mlr3::convert_task()`](https://mlr3.mlr-org.com/reference/convert_task.html).
+  converting a supervised task.
+- `tgen("blobs")$plot()` now checks that `n` is a positive count.
+
+### Bug fixes
+
 - [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
   and
   [`as_tasks_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
   with `clone = TRUE` now return a deep clone, so the internal
   validation task is no longer shared with the original task.
-- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
-  now converts any task, including a plain `TaskUnsupervised`, to a
-  `TaskClust`.
-- [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)
-  now raises an error for unknown arguments instead of silently ignoring
-  them, like the task converters of mlr3.
-- `clust.dbscan`, `clust.optics`, and `clust.stdbscan` now support
-  `search = "bdtree"` (box-decomposition tree) from dbscan 1.3.0, and
-  `clust.dbscan` and `clust.optics` gain the `shrinkRule` parameter to
-  control how the tree is built.
-- `clust.gmeans` now requires gmeans 0.3.0, which changed several
-  defaults, and `k_max` accepts `Inf`.
-- `clust.hdbscan` gains the `min_cluster_size` parameter from dbscan
-  1.3.1, and `minPts` is no longer set on construction since
-  [`dbscan::hdbscan()`](https://michael.hahsler.net/dbscan/reference/hdbscan.html)
-  now defaults to 5 itself.
 - `PredictionClust` objects combined with
   [`c()`](https://rdrr.io/r/base/c.html) now have the columns of their
   probability matrices aligned by cluster label instead of by position,
@@ -35,11 +52,6 @@
 - `PredictionClust` now rejects extra data whose names collide with
   reserved prediction columns, which previously broke
   [`as.data.table()`](https://rdrr.io/pkg/data.table/man/as.data.table.html).
-- `PredictionClust` now requires the columns of the probability matrix
-  to have unique names. Duplicated names previously broke
-  [`as.data.table()`](https://rdrr.io/pkg/data.table/man/as.data.table.html),
-  and unnamed columns were labeled by position.
-- `tgen("blobs")$plot()` now checks that `n` is a positive count.
 
 ## mlr3cluster 0.7.0
 
