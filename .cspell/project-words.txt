@@ -5,6 +5,7 @@ autotest
 banerjee
 bezdek
 bibentries
+bdtree
 bien
 birant
 bodenhofer
@@ -123,6 +124,7 @@ protocut
 Pulatov
 qtclust
 randomcent
+rbfdot
 rcpp
 rdname
 reclustered
