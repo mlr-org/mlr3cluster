@@ -9,6 +9,16 @@ test_that("autotest", {
   expect_warning(learner$predict(task[[1L]]), "doesn't predict on new data")
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.tclust")
+  exclude = c(
+    "x", # handled by mlr3
+    "iter.max" # deprecated
+  )
+  result = run_paramtest(learner, tclust::tclust, exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.tclust")

@@ -1,5 +1,16 @@
 skip_if_not_installed("clustMixType")
 
+test_that("paramtest", {
+  learner = lrn("clust.kproto")
+  result = run_paramtest(
+    learner,
+    getS3method("kproto", "default", envir = asNamespace("clustMixType")),
+    exclude = "x",
+    tag = "train"
+  )
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   withr::local_seed(1L)
   data = data.frame(

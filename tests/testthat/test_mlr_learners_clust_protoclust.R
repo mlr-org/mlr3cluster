@@ -7,6 +7,23 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.protoclust")
+  exclude = c(
+    "d", # handled by mlr3
+    "x", # handled by mlr3
+    "hc", # the fitted model
+    "h" # the tree is cut by `k`
+  )
+  result = run_paramtest(
+    learner,
+    list(protoclust::protoclust, protoclust::protocut, stats::dist),
+    exclude = exclude,
+    tag = "train"
+  )
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.protoclust")

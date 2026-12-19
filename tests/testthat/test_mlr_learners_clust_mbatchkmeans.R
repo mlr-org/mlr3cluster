@@ -7,6 +7,20 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.MBatchKMeans")
+  result = run_paramtest(learner, ClusterR::MiniBatchKmeans, exclude = "data", tag = "train")
+  expect_true(result, info = result$error)
+
+  exclude = c(
+    "data", # handled by mlr3
+    "CENTROIDS", # the fitted model
+    "fuzzy" # set by the predict type
+  )
+  result = run_paramtest(learner, ClusterR::predict_KMeans, exclude = exclude, tag = "predict")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.MBatchKMeans")

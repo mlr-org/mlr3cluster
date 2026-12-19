@@ -9,6 +9,18 @@ test_that("autotest", {
   expect_warning(learner$predict(task[[1L]]), "doesn't predict on new data")
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.genie")
+  fun = list(getS3method("gclust", "default", envir = asNamespace("genieclust")), stats::cutree)
+  exclude = c(
+    "d", # handled by mlr3
+    "tree", # the fitted model
+    "h" # the tree is cut by `k`
+  )
+  result = run_paramtest(learner, fun, exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("single-feature task errors", {
   task = as_task_clust(data.frame(x = rnorm(20L)))
   learner = lrn("clust.genie")

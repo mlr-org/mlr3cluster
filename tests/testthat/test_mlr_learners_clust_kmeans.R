@@ -7,6 +7,12 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.kmeans")
+  result = run_paramtest(learner, stats::kmeans, exclude = "x", tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.kmeans")

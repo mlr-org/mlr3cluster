@@ -7,6 +7,22 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.specc")
+  exclude = c(
+    "x", # handled by mlr3
+    "na.action", # not exposed
+    "kpar", # built from the kernel parameters
+    "sigma", # passed in `kpar`
+    "degree", # passed in `kpar`
+    "scale", # passed in `kpar`
+    "offset", # passed in `kpar`
+    "order" # passed in `kpar`
+  )
+  result = run_paramtest(learner, s4_local(getMethod(kernlab::specc, "matrix")), exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.specc")

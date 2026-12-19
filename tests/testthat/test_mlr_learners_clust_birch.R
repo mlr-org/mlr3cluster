@@ -7,6 +7,12 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.birch")
+  result = run_paramtest(learner, stream::DSC_BIRCH, exclude = "formula", tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.birch", threshold = 0.1, branching = 8L, maxLeaf = 20L)

@@ -7,6 +7,17 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.ap")
+  result = run_paramtest(
+    learner,
+    s4_local(getMethod(apcluster::apcluster, c("function", "ANY"))),
+    exclude = "x",
+    tag = "train"
+  )
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.ap")

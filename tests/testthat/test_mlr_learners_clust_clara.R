@@ -7,6 +7,16 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.clara")
+  exclude = c(
+    "x", # handled by mlr3
+    "cluster.only" # returns only the clustering
+  )
+  result = run_paramtest(learner, cluster::clara, exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("predicting errors informatively for unsupported training options", {
   task = tsk("usarrests")
   learner = lrn("clust.clara", metric = "jaccard")

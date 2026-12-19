@@ -7,6 +7,12 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.dbscan_fpc")
+  result = run_paramtest(learner, fpc::dbscan, exclude = "data", tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("predicting errors informatively when trained with seeds = FALSE", {
   task = tsk("usarrests")
   learner = lrn("clust.dbscan_fpc", eps = 25, seeds = FALSE)

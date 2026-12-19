@@ -18,6 +18,26 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.stdbscan")
+  exclude = c(
+    "data", # handled by mlr3
+    "x", # set by stdbscan::st_dbscan()
+    "eps", # set by stdbscan::st_dbscan()
+    "minPts", # set by stdbscan::st_dbscan()
+    "query", # only for neighbor searches
+    "sort", # only for neighbor searches
+    "shrinkRule" # not supported by stdbscan::st_dbscan()
+  )
+  result = run_paramtest(
+    learner,
+    list(stdbscan::st_dbscan, dbscan::dbscan, dbscan::frNN),
+    exclude = exclude,
+    tag = "train"
+  )
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   geolife_traj = load_dataset("geolife_traj", package = "stdbscan")
   date_time = as.POSIXct(paste(geolife_traj$date, geolife_traj$time), format = "%Y-%m-%d %H:%M:%S", tz = "UTC")

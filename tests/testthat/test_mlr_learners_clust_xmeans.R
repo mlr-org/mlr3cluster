@@ -8,6 +8,13 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.xmeans")
+  RWeka::WPM("load-package", "XMeans")
+  result = run_paramtest(learner, list(weka_args("weka/clusterers/XMeans")), tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("C is not reset when other parameters are set", {
   learner = lrn("clust.xmeans", S = 11L)
   learner$train(tsk("usarrests"))

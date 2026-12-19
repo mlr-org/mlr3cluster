@@ -7,6 +7,23 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.optics")
+  exclude = c(
+    "x", # handled by mlr3
+    "object", # the fitted model
+    "query", # only for neighbor searches
+    "sort" # only for neighbor searches
+  )
+  result = run_paramtest(
+    learner,
+    list(dbscan::optics, dbscan::extractDBSCAN, dbscan::frNN),
+    exclude = exclude,
+    tag = "train"
+  )
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.optics")

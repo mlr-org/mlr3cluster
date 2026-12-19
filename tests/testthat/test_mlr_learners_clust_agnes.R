@@ -7,6 +7,18 @@ test_that("autotest", {
   expect_warning(learner$predict(task[[1L]]), "doesn't predict on new data")
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.agnes")
+  exclude = c(
+    "x", # handled by mlr3
+    "diss", # dissimilarities are not supported
+    "tree", # the fitted model
+    "h" # the tree is cut by `k`
+  )
+  result = run_paramtest(learner, list(cluster::agnes, stats::cutree), exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.agnes")

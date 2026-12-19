@@ -8,6 +8,12 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.ff")
+  result = run_paramtest(learner, list(weka_args(RWeka::FarthestFirst)), tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.ff")

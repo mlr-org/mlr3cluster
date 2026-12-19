@@ -7,6 +7,17 @@ test_that("autotest", {
   expect_warning(learner$predict(task[[1L]]), "doesn't predict on new data")
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.fanny")
+  exclude = c(
+    "x", # handled by mlr3
+    "diss", # dissimilarities are not supported
+    "cluster.only" # returns only the clustering
+  )
+  result = run_paramtest(learner, cluster::fanny, exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.fanny")

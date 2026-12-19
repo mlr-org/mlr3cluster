@@ -7,6 +7,24 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.kmeans_rcpp")
+  exclude = c(
+    "data", # handled by mlr3
+    "fuzzy" # memberships are computed during prediction
+  )
+  result = run_paramtest(learner, ClusterR::KMeans_rcpp, exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+
+  exclude = c(
+    "object", # the fitted model
+    "newdata", # handled by mlr3
+    "fuzzy" # set by the predict type
+  )
+  result = run_paramtest(learner, getS3method("predict", "KMeansCluster"), exclude = exclude, tag = "predict")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.kmeans_rcpp")

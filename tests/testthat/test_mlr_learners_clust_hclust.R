@@ -7,6 +7,19 @@ test_that("autotest", {
   expect_warning(learner$predict(task[[1L]]), "doesn't predict on new data")
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.hclust")
+  exclude = c(
+    "d", # handled by mlr3
+    "x", # handled by mlr3
+    "tree", # the fitted model
+    "h", # the tree is cut by `k`
+    "distmethod" # `method` of stats::dist()
+  )
+  result = run_paramtest(learner, list(stats::hclust, stats::dist, stats::cutree), exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.hclust")

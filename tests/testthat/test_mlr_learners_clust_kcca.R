@@ -10,6 +10,24 @@ test_that("autotest", {
   expect_prediction_clust(p, learner)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.kcca")
+  exclude = c(
+    "x", # handled by mlr3
+    "control", # built from the control parameters
+    "ntry", # only used by flexclust::qtclust()
+    "min.size", # only used by flexclust::qtclust()
+    "subsampling" # only used by flexclust::qtclust()
+  )
+  result = run_paramtest(
+    learner,
+    list(flexclust::kcca, slotNames("flexclustControl")),
+    exclude = exclude,
+    tag = "train"
+  )
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.kcca")

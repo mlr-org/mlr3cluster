@@ -7,6 +7,20 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.gmeans")
+  exclude = c(
+    "x", # handled by mlr3
+    "centers", # chosen by gmeans::gmeans()
+    "nstart" # not exposed
+  )
+  result = run_paramtest(learner, list(gmeans::gmeans, stats::kmeans), exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+
+  result = run_paramtest(learner, getS3method("predict", "gmeans"), exclude = c("object", "newdata"), tag = "predict")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.gmeans")

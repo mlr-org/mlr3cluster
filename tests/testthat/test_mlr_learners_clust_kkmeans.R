@@ -7,6 +7,22 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.kkmeans")
+  exclude = c(
+    "x", # handled by mlr3
+    "na.action", # not exposed
+    "kpar", # built from the kernel parameters
+    "sigma", # passed in `kpar`
+    "degree", # passed in `kpar`
+    "scale", # passed in `kpar`
+    "offset", # passed in `kpar`
+    "order" # passed in `kpar`
+  )
+  result = run_paramtest(learner, s4_local(getMethod(kernlab::kkmeans, "matrix")), exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("single-feature task errors", {
   task = as_task_clust(data.frame(x = rnorm(20L)))
   learner = lrn("clust.kkmeans")

@@ -10,6 +10,22 @@ test_that("autotest", {
   expect_prediction_clust(p, learner)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.movMF")
+  exclude = c(
+    "x", # handled by mlr3
+    "control", # built from the control parameters
+    # control parameters, which are not formal arguments
+    "E",
+    "kappa",
+    "ids",
+    "start",
+    learner$param_set$ids(tags = "control")
+  )
+  result = run_paramtest(learner, movMF::movMF, exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("Learner properties are respected", {
   task = tsk("usarrests")
   learner = lrn("clust.movMF")

@@ -8,6 +8,28 @@ test_that("autotest", {
   expect_true(result, info = result$error)
 })
 
+test_that("paramtest", {
+  learner = lrn("clust.flexmix")
+  fun = list(
+    flexmix::flexmix,
+    flexmix::stepFlexmix,
+    flexmix::FLXMCmvnorm,
+    flexmix::FLXMCmvbinary,
+    slotNames("FLXcontrol")
+  )
+  exclude = c(
+    "formula", # handled by mlr3
+    "data", # handled by mlr3
+    "concomitant", # not exposed
+    "weights", # not exposed
+    "control", # built from the control parameters
+    "drop", # only for several values of `k`
+    "unique" # only for several values of `k`
+  )
+  result = run_paramtest(learner, fun, exclude = exclude, tag = "train")
+  expect_true(result, info = result$error)
+})
+
 test_that("nrep runs repeated EM initializations", {
   task = tsk("usarrests")
 
