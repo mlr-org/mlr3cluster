@@ -20,7 +20,7 @@ check_prediction_data.PredictionDataClust = function(pdata, ...) {
 
   prob = pdata$prob
   if (!is.null(prob)) {
-    assert_matrix(prob)
+    assert_matrix(prob, col.names = "unique")
     assert_prediction_count(nrow(prob), n, "prob")
     assert_numeric(prob, lower = 0, upper = 1)
     if (!is.null(rownames(prob))) {
@@ -29,7 +29,7 @@ check_prediction_data.PredictionDataClust = function(pdata, ...) {
     }
 
     labels = suppressWarnings(as.integer(colnames(prob)))
-    if (length(labels) == 0L || anyNA(labels)) {
+    if (anyNA(labels)) {
       labels = seq_col(prob)
     }
 

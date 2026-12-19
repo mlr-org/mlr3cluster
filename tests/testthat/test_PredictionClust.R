@@ -161,6 +161,12 @@ test_that("combining empty prob predictions with conflicting clusters errors", {
   expect_matrix(combined$prob, nrows = 5L, ncols = 3L)
 })
 
+test_that("prob matrices need unique column names", {
+  prob = matrix(c(0.9, 0.2, 0.1, 0.8), nrow = 2L, dimnames = list(NULL, c("1", "1")))
+  expect_error(PredictionClust$new(row_ids = 1:2, prob = prob), "unique colnames")
+  expect_error(PredictionClust$new(row_ids = 1:2, prob = unname(prob)), "Must have colnames")
+})
+
 test_that("as.data.table works for unchecked prob-only predictions", {
   prob = matrix(c(0.7, 0.3, 0.2, 0.8), nrow = 2L, byrow = TRUE, dimnames = list(NULL, c("1", "2")))
   p = PredictionClust$new(row_ids = 1:2, prob = prob, check = FALSE)
