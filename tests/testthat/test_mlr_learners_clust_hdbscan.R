@@ -14,7 +14,8 @@ test_that("Learner properties are respected", {
 
   # test on multiple paramsets
   parset_list = list(
-    list(minPts = 5L),
+    list(),
+    list(minPts = 5L, min_cluster_size = 10L),
     list(minPts = 5L, gen_hdbscan_tree = TRUE),
     list(minPts = 5L, gen_simplified_tree = TRUE),
     list(minPts = 5L, gen_hdbscan_tree = TRUE, gen_simplified_tree = TRUE)

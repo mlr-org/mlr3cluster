@@ -7,9 +7,6 @@
 \description{
 HDBSCAN (hierarchical DBSCAN) clustering.
 Calls \code{\link[dbscan:hdbscan]{dbscan::hdbscan()}} from package \CRANpkg{dbscan}.
-
-The \code{minPts} parameter is set to 5 by default since \code{\link[dbscan:hdbscan]{dbscan::hdbscan()}} doesn't have a default value for the minimum
-size of clusters.
 }
 \section{Dictionary}{
 
@@ -33,7 +30,8 @@ lrn("clust.hdbscan")
 \section{Parameters}{
 \tabular{lllll}{
    Id \tab Type \tab Default \tab Levels \tab Range \cr
-   minPts \tab integer \tab - \tab  \tab \eqn{[2, \infty)}{[2, Inf)} \cr
+   minPts \tab integer \tab 5 \tab  \tab \eqn{[2, \infty)}{[2, Inf)} \cr
+   min_cluster_size \tab integer \tab - \tab  \tab \eqn{[1, \infty)}{[1, Inf)} \cr
    cluster_selection_epsilon \tab numeric \tab 0 \tab  \tab \eqn{(-\infty, \infty)}{(-Inf, Inf)} \cr
    gen_hdbscan_tree \tab logical \tab FALSE \tab TRUE, FALSE \tab - \cr
    gen_simplified_tree \tab logical \tab FALSE \tab TRUE, FALSE \tab - \cr

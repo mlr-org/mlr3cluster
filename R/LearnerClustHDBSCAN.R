@@ -7,9 +7,6 @@
 #' HDBSCAN (hierarchical DBSCAN) clustering.
 #' Calls [dbscan::hdbscan()] from package \CRANpkg{dbscan}.
 #'
-#' The `minPts` parameter is set to 5 by default since [dbscan::hdbscan()] doesn't have a default value for the minimum
-#' size of clusters.
-#'
 #' @templateVar id clust.hdbscan
 #' @template learner
 #'
@@ -27,7 +24,8 @@ LearnerClustHDBSCAN = R6Class(
     #' Creates a new instance of this [R6][R6::R6Class] class.
     initialize = function() {
       param_set = ps(
-        minPts = p_int(2L, init = 5L, tags = c("train", "required")),
+        minPts = p_int(2L, default = 5L, tags = "train"),
+        min_cluster_size = p_int(1L, tags = "train"),
         cluster_selection_epsilon = p_dbl(default = 0, tags = "train"),
         gen_hdbscan_tree = p_lgl(default = FALSE, tags = "train"),
         gen_simplified_tree = p_lgl(default = FALSE, tags = "train"),
