@@ -222,7 +222,7 @@ print(learner$native_model)
 #> The clustering contains 3 cluster(s) and 13 noise points.
 #> 
 #>  0  1  2  3 
-#> 13 17 11  9 
+#> 13  9 11 17 
 #> 
 #> Available fields: cluster, minPts, coredist, cluster_scores,
 #>                   membership_prob, outlier_scores, hc

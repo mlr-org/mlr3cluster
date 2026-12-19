@@ -62,7 +62,11 @@
 <li>
 <code>clust.gmeans</code> now requires gmeans 0.3.0, which changed several defaults, and <code>k_max</code> accepts <code>Inf</code>.</li>
 <li>
+<code>PredictionClust</code> objects combined with <code><a href="https://rdrr.io/r/base/c.html" class="external-link">c()</a></code> now have the columns of their probability matrices aligned by cluster label instead of by position, and combining predictions with different cluster labels raises an error.</li>
+<li>
 <code>PredictionClust</code> now rejects extra data whose names collide with reserved prediction columns, which previously broke <code><a href="https://rdrr.io/pkg/data.table/man/as.data.table.html" class="external-link">as.data.table()</a></code>.</li>
+<li>
+<code>PredictionClust</code> now requires the columns of the probability matrix to have unique names. Duplicated names previously broke <code><a href="https://rdrr.io/pkg/data.table/man/as.data.table.html" class="external-link">as.data.table()</a></code>, and unnamed columns were labeled by position.</li>
 <li>
 <code>tgen("blobs")$plot()</code> now checks that <code>n</code> is a positive count.</li>
 </ul></div>

@@ -23,9 +23,18 @@
   control how the tree is built.
 - `clust.gmeans` now requires gmeans 0.3.0, which changed several
   defaults, and `k_max` accepts `Inf`.
+- `PredictionClust` objects combined with
+  [`c()`](https://rdrr.io/r/base/c.html) now have the columns of their
+  probability matrices aligned by cluster label instead of by position,
+  and combining predictions with different cluster labels raises an
+  error.
 - `PredictionClust` now rejects extra data whose names collide with
   reserved prediction columns, which previously broke
   [`as.data.table()`](https://rdrr.io/pkg/data.table/man/as.data.table.html).
+- `PredictionClust` now requires the columns of the probability matrix
+  to have unique names. Duplicated names previously broke
+  [`as.data.table()`](https://rdrr.io/pkg/data.table/man/as.data.table.html),
+  and unnamed columns were labeled by position.
 - `tgen("blobs")$plot()` now checks that `n` is a positive count.
 
 ## mlr3cluster 0.7.0
