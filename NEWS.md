@@ -6,6 +6,7 @@
 * `as_task_clust()` now raises an error for unknown arguments instead of silently ignoring them, like the task converters of mlr3.
 * `clust.dbscan`, `clust.optics`, and `clust.stdbscan` now support `search = "bdtree"` (box-decomposition tree) from dbscan 1.3.0, and `clust.dbscan` and `clust.optics` gain the `shrinkRule` parameter to control how the tree is built.
 * `clust.gmeans` now requires gmeans 0.3.0, which changed several defaults, and `k_max` accepts `Inf`.
+* `PredictionClust` objects combined with `c()` now have the columns of their probability matrices aligned by cluster label instead of by position, and combining predictions with different cluster labels raises an error.
 * `PredictionClust` now rejects extra data whose names collide with reserved prediction columns, which previously broke `as.data.table()`.
 * `PredictionClust` now requires the columns of the probability matrix to have unique names. Duplicated names previously broke `as.data.table()`, and unnamed columns were labeled by position.
 * `tgen("blobs")$plot()` now checks that `n` is a positive count.

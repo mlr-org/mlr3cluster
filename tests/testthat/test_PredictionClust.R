@@ -161,6 +161,20 @@ test_that("combining empty prob predictions with conflicting clusters errors", {
   expect_matrix(combined$prob, nrows = 5L, ncols = 3L)
 })
 
+test_that("combining prob predictions aligns columns by cluster label", {
+  prob = c(0.9, 0.2, 0.1, 0.8)
+  p1 = PredictionClust$new(row_ids = 1:2, prob = matrix(prob, nrow = 2L, dimnames = list(NULL, c("1", "2"))))
+  p2 = PredictionClust$new(row_ids = 3:4, prob = matrix(prob, nrow = 2L, dimnames = list(NULL, c("2", "1"))))
+  combined = c(p1, p2)
+  expect_prediction(combined)
+  expect_identical(combined$partition, c(1L, 2L, 2L, 1L))
+  expect_identical(colnames(combined$prob), c("1", "2"))
+  expect_identical(unname(combined$prob[, "1"]), c(0.9, 0.2, 0.1, 0.8))
+
+  p3 = PredictionClust$new(row_ids = 5:6, prob = matrix(prob, nrow = 2L, dimnames = list(NULL, c("3", "4"))))
+  expect_error(c(p1, p3), "Different cluster labels", class = "Mlr3ErrorInput")
+})
+
 test_that("prob matrices need unique column names", {
   prob = matrix(c(0.9, 0.2, 0.1, 0.8), nrow = 2L, dimnames = list(NULL, c("1", "1")))
   expect_error(PredictionClust$new(row_ids = 1:2, prob = prob), "unique colnames")

@@ -102,6 +102,14 @@ c.PredictionDataClust = function(..., keep_duplicates = TRUE) {
   if (uniqueN(map_int(known, ncol)) > 1L) {
     error_input("Cannot combine predictions: Different number of clusters.")
   }
+  labels = if (length(known) > 0L) colnames(known[[1L]])
+  if (!every(known, function(p) setequal(colnames(p), labels))) {
+    error_input("Cannot combine predictions: Different cluster labels.")
+  }
+  # the column order may differ, unchecked predictions without column names are combined by position
+  if (!is.null(labels)) {
+    known = map(known, function(p) p[, labels, drop = FALSE])
+  }
   prob = if (length(known) > 0L) do.call(rbind, known) else probs[[1L]]
 
   extra = NULL
