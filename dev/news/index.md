@@ -23,6 +23,10 @@
   control how the tree is built.
 - `clust.gmeans` now requires gmeans 0.3.0, which changed several
   defaults, and `k_max` accepts `Inf`.
+- `clust.hdbscan` gains the `min_cluster_size` parameter from dbscan
+  1.3.1, and `minPts` is no longer set on construction since
+  [`dbscan::hdbscan()`](https://michael.hahsler.net/dbscan/reference/hdbscan.html)
+  now defaults to 5 itself.
 - `PredictionClust` objects combined with
   [`c()`](https://rdrr.io/r/base/c.html) now have the columns of their
   probability matrices aligned by cluster label instead of by position,
