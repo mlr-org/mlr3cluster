@@ -82,7 +82,7 @@ LearnerClustPAM = R6Class(
         if (length(pv$medoids) != pv$k) {
           error_config("number of `medoids` needs to match `k`!")
         }
-        if (sum(pv$medoids <= task$nrow & pv$medoids >= 1L) != pv$k) {
+        if (!test_integerish(pv$medoids, lower = 1L, upper = task$nrow)) {
           error_input("`medoids` need to contain valid indices from 1 to %i (number of observations)!", task$nrow)
         }
       }

@@ -98,12 +98,12 @@ LearnerClustKKMeans = R6Class(
 
       data = as.matrix(task$data())
       m = invoke(kernlab::kkmeans, x = data, .args = pv)
+      cl = as.integer(m)
       if (self$save_assignments) {
-        self$assignments = as.integer(m)
+        self$assignments = cl
       }
 
       # predict needs the training data and per-cluster kernel means to compute feature-space centroid distances
-      cl = as.integer(m)
       clusters = sort(unique(cl))
       # per-cluster kernel blocks avoid materializing the full n x n training kernel matrix
       within = map_dbl(clusters, function(cc) {

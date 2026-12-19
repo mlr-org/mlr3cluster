@@ -91,10 +91,7 @@ LearnerClustMclust = R6Class(
         .opts = allow_partial_matching
       )
       partition = as.integer(predictions$classification)
-      prob = NULL
-      if (self$predict_type == "prob") {
-        prob = predictions$z
-      }
+      prob = if (self$predict_type == "prob") predictions$z
       list(partition = partition, prob = prob)
     }
   )
