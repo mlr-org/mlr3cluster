@@ -42,7 +42,6 @@ or with the associated sugar function
 | eps_spatial | numeric | \- |  | \\\[0, \infty)\\ |
 | eps_temporal | numeric | \- |  | \\\[0, \infty)\\ |
 | min_pts | integer | \- |  | \\\[1, \infty)\\ |
-| weights | untyped | NULL |  | \- |
 | borderPoints | logical | TRUE | TRUE, FALSE | \- |
 | search | character | kdtree | kdtree, linear, dist, bdtree | \- |
 | bucketSize | integer | 10 |  | \\\[1, \infty)\\ |
@@ -210,6 +209,6 @@ print(learner)
 #> • Predict Types: [partition]
 #> • Feature Types: integer and numeric
 #> • Encapsulation: none (fallback: -)
-#> • Properties: density, exclusive, and partial
-#> • Other settings: use_weights = 'error', predict_raw = 'FALSE'
+#> • Properties: density, exclusive, partial, and weights
+#> • Other settings: use_weights = 'use', predict_raw = 'FALSE'
 ```

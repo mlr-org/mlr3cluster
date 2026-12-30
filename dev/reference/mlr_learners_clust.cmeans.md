@@ -47,7 +47,6 @@ or with the associated sugar function
 | method   | character | cmeans    | cmeans, ufcl         | \-               |
 | m        | numeric   | 2         |                      | \\\[1, \infty)\\ |
 | rate.par | numeric   | \-        |                      | \\\[0, 1\]\\     |
-| weights  | untyped   | 1L        |                      | \-               |
 | control  | untyped   | \-        |                      | \-               |
 
 ## References
@@ -208,8 +207,8 @@ print(learner)
 #> • Predict Types: [partition] and prob
 #> • Feature Types: logical, integer, and numeric
 #> • Encapsulation: none (fallback: -)
-#> • Properties: complete, fuzzy, and partitional
-#> • Other settings: use_weights = 'error', predict_raw = 'FALSE'
+#> • Properties: complete, fuzzy, partitional, and weights
+#> • Other settings: use_weights = 'use', predict_raw = 'FALSE'
 
 # Define a Task
 task = tsk("usarrests")

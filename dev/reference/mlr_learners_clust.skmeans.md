@@ -11,6 +11,8 @@ are partitioned by maximizing cosine similarity to cluster prototypes.
 Predictions on new data assign each observation to the prototype with
 the highest cosine similarity. Rows with zero norm are not allowed by
 [`skmeans::skmeans()`](https://rdrr.io/pkg/skmeans/man/skmeans.html).
+Observation weights are only supported by the methods `"genetic"` and
+`"pclust"`.
 
 ## Dictionary
 
@@ -44,7 +46,6 @@ or with the associated sugar function
 | k | integer | \- |  | \\\[2, \infty)\\ |
 | method | character | \- | genetic, pclust, CLUTO, gmeans, LIH, LIHC | \- |
 | m | numeric | 1 |  | \\\[1, \infty)\\ |
-| weights | untyped | 1 |  | \- |
 | start | untyped | "p" |  | \- |
 | maxiter | integer | \- |  | \\\[1, \infty)\\ |
 | nruns | integer | \- |  | \\\[1, \infty)\\ |
@@ -210,8 +211,8 @@ print(learner)
 #> • Predict Types: [partition]
 #> • Feature Types: logical, integer, and numeric
 #> • Encapsulation: none (fallback: -)
-#> • Properties: complete, exclusive, and partitional
-#> • Other settings: use_weights = 'error', predict_raw = 'FALSE'
+#> • Properties: complete, exclusive, partitional, and weights
+#> • Other settings: use_weights = 'use', predict_raw = 'FALSE'
 
 # Define a Task
 task = tsk("usarrests")
