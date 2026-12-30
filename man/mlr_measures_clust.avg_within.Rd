@@ -43,6 +43,7 @@ Other cluster measures:
 \code{\link{mlr_measures_clust.avg_between}},
 \code{\link{mlr_measures_clust.ch}},
 \code{\link{mlr_measures_clust.davies_bouldin}},
+\code{\link{mlr_measures_clust.dbcv}},
 \code{\link{mlr_measures_clust.dunn}},
 \code{\link{mlr_measures_clust.dunn2}},
 \code{\link{mlr_measures_clust.entropy}},

@@ -198,3 +198,12 @@ cluster_silhouette = function(d, clustering) {
   }
   mean(cluster::silhouette(clustering, dmatrix = d)[, "sil_width"])
 }
+
+cluster_dbcv = function(x, clustering) {
+  # dbscan::dbcv() treats cluster 0 and clusters with fewer than 3 observations as noise
+  sizes = table(clustering[clustering != 0L])
+  if (sum(sizes >= 3L) < 2L) {
+    return(NaN)
+  }
+  dbscan::dbcv(x, clustering)$score
+}

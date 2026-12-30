@@ -24,12 +24,14 @@ coresets
 countmode
 cran
 Damir
+dbcv
 dbscan
 deparsed
 dhillon
 dimitriadou
 diss
 distmethod
+dspc
 everitt
 extralearners
 fichtenberger
@@ -93,6 +95,7 @@ minprior
 mirai
 Mises
 missings
+moulavi
 movmf
 msrs
 Mücke

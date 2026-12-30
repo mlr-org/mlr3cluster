@@ -168,3 +168,16 @@ test_that("cluster measures match fpc with different k", {
     expect_equal(cluster_avg_within(d, clustering), fpc_stats$average.within, info = sprintf("avg_within k=%d", k))
   }
 })
+
+test_that("cluster_dbcv returns NaN for fewer than two valid clusters", {
+  skip_if_not_installed("dbscan")
+  x = as.matrix(datasets::USArrests)
+
+  expect_no_warning({
+    expect_identical(cluster_dbcv(x, rep(0L, 50L)), NaN)
+    expect_identical(cluster_dbcv(x, rep(1L, 50L)), NaN)
+    expect_identical(cluster_dbcv(x, rep(0:1, each = 25L)), NaN)
+    expect_identical(cluster_dbcv(x, rep(1:2, c(48L, 2L))), NaN)
+  })
+  expect_number(cluster_dbcv(x, rep(0:2, c(10L, 20L, 20L))), lower = -1, upper = 1)
+})

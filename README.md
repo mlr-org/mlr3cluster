@@ -43,7 +43,7 @@ The current version of **mlr3cluster** contains:
 
 - A selection of 39 clustering learners that represent a wide variety of
   clusterers: partitional, hierarchical, fuzzy, etc.
-- A selection of 12 performance measures
+- A selection of 13 performance measures
 - Two built-in tasks to get started with clustering
 
 Also, the package is integrated with
@@ -104,6 +104,7 @@ create great visualizations with just one line of code!
 | [clust.avg_within](https://mlr3cluster.mlr-org.com/reference/mlr_measures_clust.avg_within) | Average Within | [cluster](https://cran.r-project.org/package=cluster) |
 | [clust.ch](https://mlr3cluster.mlr-org.com/reference/mlr_measures_clust.ch) | Calinski Harabasz |  |
 | [clust.davies_bouldin](https://mlr3cluster.mlr-org.com/reference/mlr_measures_clust.davies_bouldin) | Davies-Bouldin |  |
+| [clust.dbcv](https://mlr3cluster.mlr-org.com/reference/mlr_measures_clust.dbcv) | Density-Based Clustering Validation | [dbscan](https://cran.r-project.org/package=dbscan) |
 | [clust.dunn](https://mlr3cluster.mlr-org.com/reference/mlr_measures_clust.dunn) | Dunn | [cluster](https://cran.r-project.org/package=cluster) |
 | [clust.dunn2](https://mlr3cluster.mlr-org.com/reference/mlr_measures_clust.dunn2) | Dunn2 | [cluster](https://cran.r-project.org/package=cluster) |
 | [clust.entropy](https://mlr3cluster.mlr-org.com/reference/mlr_measures_clust.entropy) | Entropy |  |

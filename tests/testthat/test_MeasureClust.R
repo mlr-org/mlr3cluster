@@ -6,7 +6,7 @@ test_that("Cluster measures", {
 
   for (key in keys) {
     m = mlr_measures$get(key)
-    if (m$task_type == "clust") {
+    if (m$task_type == "clust" && require_namespaces(m$packages, quietly = TRUE)) {
       perf = m$score(prediction = p, task = task, learner = learner)
       expect_number(perf, na.ok = FALSE, lower = m$range[1L], upper = m$range[2L])
     }
@@ -60,7 +60,10 @@ test_that("empty predictions score as NaN", {
   p = learner$predict(task, row_ids = integer())
 
   for (key in mlr_measures$keys("clust")) {
-    expect_true(is.nan(msr(key)$score(prediction = p, task = task)), info = key)
+    m = msr(key)
+    if (require_namespaces(m$packages, quietly = TRUE)) {
+      expect_true(is.nan(m$score(prediction = p, task = task)), info = key)
+    }
   }
 })
 
@@ -83,4 +86,25 @@ test_that("Single-cluster edge cases are handled consistently", {
   )
   expect_equal(msr("clust.entropy")$score(prediction = p, task = task), 0)
   expect_equal(msr("clust.wss")$score(prediction = p, task = task), cluster_wss(as.matrix(task$data()), p$partition))
+})
+
+test_that("clust.dbcv prefers density-based clusters and treats cluster 0 as noise", {
+  skip_if_not_installed("dbscan")
+  withr::local_seed(1L)
+  angle = stats::runif(100L, 0, pi)
+  data = data.table(
+    x = c(cos(angle), 1 - cos(angle)) + stats::rnorm(200L, sd = 0.05),
+    y = c(sin(angle), 0.5 - sin(angle)) + stats::rnorm(200L, sd = 0.05)
+  )
+  task = as_task_clust(data)
+  measure = msr("clust.dbcv")
+  score = function(partition) measure$score(PredictionClust$new(task = task, partition = partition), task = task)
+
+  moons = rep(1:2, each = 100L)
+  kmeans = stats::kmeans(data, centers = 2L, nstart = 10L)$cluster
+  expect_gt(score(moons), score(kmeans))
+  expect_equal(score(moons), dbscan::dbcv(as.matrix(data), moons)$score)
+
+  # a single cluster plus noise is not a valid clustering
+  expect_no_warning(expect_identical(score(rep(0:1, each = 100L)), NaN))
 })

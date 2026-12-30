@@ -561,6 +561,15 @@ bibentries = c(
     year = "1987",
     doi = "10.1016/0377-0427(87)90125-7"
   ),
+  moulavi2014density = bibentry(
+    "inproceedings",
+    title = "Density-Based Clustering Validation",
+    author = "Davoud Moulavi and Pablo A. Jaskowiak and Ricardo J. G. B. Campello and Arthur Zimek and J\u00F6rg Sander",
+    booktitle = "Proceedings of the 2014 SIAM International Conference on Data Mining",
+    pages = "839--847",
+    year = "2014",
+    doi = "10.1137/1.9781611973440.96"
+  ),
   davies1979cluster = bibentry(
     "article",
     title = "A cluster separation measure",

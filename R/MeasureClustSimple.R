@@ -12,7 +12,7 @@ MeasureClustSimple = R6Class(
         range = c(info$lower, info$upper),
         minimize = info$minimize,
         predict_type = info$predict_type,
-        packages = if (info$input == "dist") "cluster" else character(),
+        packages = info$packages,
         properties = if (info$input != "none") "requires_task" else character(),
         label = info$label,
         man = paste0("mlr3cluster::mlr_measures_clust.", name)
@@ -297,6 +297,46 @@ measures$davies_bouldin = make_measure_info(
   upper = Inf,
   minimize = TRUE,
   input = "data"
+)
+
+#' @title Density-Based Clustering Validation Index
+#'
+#' @description
+#' Calls [dbscan::dbcv()] from package \CRANpkg{dbscan}.
+#'
+#' The density-based clustering validation (DBCV) index compares the density within clusters to the density between
+#' them.
+#' The validity of a cluster \eqn{C_i} is defined as
+#' \eqn{V(C_i) = \frac{\min_{j \neq i} \mathrm{DSPC}(C_i, C_j) - \mathrm{DSC}(C_i)}{\max(\min_{j \neq i}
+#' \mathrm{DSPC}(C_i, C_j), \mathrm{DSC}(C_i))}}{V(C_i) = (min(DSPC) - DSC) / max(min(DSPC), DSC)}
+#' where \eqn{\mathrm{DSC}}{DSC} is the density sparseness of a cluster and \eqn{\mathrm{DSPC}}{DSPC} is the density
+#' separation of a pair of clusters.
+#' The score returned is the average validity of the clusters, weighted by their share of all observations.
+#' Higher values indicate dense clusters that are separated by regions of low density.
+#' Unlike measures based on centroids or average distances, DBCV does not favor convex clusters, which makes it suitable
+#' for density-based learners such as [`clust.dbscan`][mlr_learners_clust.dbscan] and
+#' [`clust.hdbscan`][mlr_learners_clust.hdbscan].
+#'
+#' @details
+#' Observations assigned to cluster 0 are treated as noise, as are clusters with fewer than 3 observations.
+#' Noise only counts toward the total number of observations, so more noise lowers the score.
+#' The score is `NaN` if fewer than 2 clusters remain.
+#'
+#' The full distance matrix is computed, so memory usage grows quadratically with the number of observations.
+#'
+#' @templateVar id dbcv
+#' @template measure_clust
+#'
+#' @references
+#' `r format_bib("moulavi2014density")`
+measures$dbcv = make_measure_info(
+  cluster_dbcv,
+  label = "Density-Based Clustering Validation",
+  lower = -1,
+  upper = 1,
+  minimize = FALSE,
+  input = "data",
+  packages = "dbscan"
 )
 
 #' @title Average Between-Cluster Distance
