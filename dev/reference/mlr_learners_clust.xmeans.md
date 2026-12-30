@@ -165,11 +165,22 @@ Other Learner:
 [`LearnerClust`](https://mlr3cluster.mlr-org.com/dev/reference/LearnerClust.md)
 -\> `LearnerClustXMeans`
 
+## Active bindings
+
+- `marshaled`:
+
+  (`logical(1)`)  
+  Whether the learner's model is marshaled.
+
 ## Methods
 
 ### Public methods
 
 - [`LearnerClustXMeans$new()`](#method-LearnerClustXMeans-initialize)
+
+- [`LearnerClustXMeans$marshal()`](#method-LearnerClustXMeans-marshal)
+
+- [`LearnerClustXMeans$unmarshal()`](#method-LearnerClustXMeans-unmarshal)
 
 - [`LearnerClustXMeans$clone()`](#method-LearnerClustXMeans-clone)
 
@@ -197,6 +208,42 @@ Creates a new instance of this
 #### Usage
 
     LearnerClustXMeans$new()
+
+------------------------------------------------------------------------
+
+### `LearnerClustXMeans$marshal()`
+
+Marshal the learner's model.
+
+#### Usage
+
+    LearnerClustXMeans$marshal(...)
+
+#### Arguments
+
+- `...`:
+
+  (any)  
+  Additional arguments passed to
+  [`mlr3::marshal_model()`](https://mlr3.mlr-org.com/reference/marshaling.html).
+
+------------------------------------------------------------------------
+
+### `LearnerClustXMeans$unmarshal()`
+
+Unmarshal the learner's model.
+
+#### Usage
+
+    LearnerClustXMeans$unmarshal(...)
+
+#### Arguments
+
+- `...`:
+
+  (any)  
+  Additional arguments passed to
+  [`mlr3::unmarshal_model()`](https://mlr3.mlr-org.com/reference/marshaling.html).
 
 ------------------------------------------------------------------------
 
@@ -228,6 +275,6 @@ print(learner)
 #> • Predict Types: [partition]
 #> • Feature Types: logical, integer, and numeric
 #> • Encapsulation: none (fallback: -)
-#> • Properties: complete, exclusive, missings, and partitional
+#> • Properties: complete, exclusive, marshal, missings, and partitional
 #> • Other settings: use_weights = 'error', predict_raw = 'FALSE'
 ```

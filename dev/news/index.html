@@ -64,6 +64,8 @@
 <h3 id="bug-fixes-development-version">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-development-version"></a></h3>
 <ul><li>
 <code>clust.dbscan</code>, <code>clust.dbscan_fpc</code>, <code>clust.hdbscan</code>, <code>clust.optics</code>, and <code>clust.stdbscan</code> now predict noise when all training observations are noise, instead of raising an error.</li>
+<li>
+<code>clust.xmeans</code> now supports marshaling, so its models can be used after parallel resampling, encapsulated training, or saving to disk.</li>
 </ul></div>
 </div>
     <div class="section level2">
