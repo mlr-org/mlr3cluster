@@ -154,6 +154,8 @@
   : Calinski Harabasz Pseudo F-Statistic
 - [`mlr_measures_clust.davies_bouldin`](https://mlr3cluster.mlr-org.com/dev/reference/mlr_measures_clust.davies_bouldin.md)
   : Davies-Bouldin Index
+- [`mlr_measures_clust.dbcv`](https://mlr3cluster.mlr-org.com/dev/reference/mlr_measures_clust.dbcv.md)
+  : Density-Based Clustering Validation Index
 - [`mlr_measures_clust.dunn`](https://mlr3cluster.mlr-org.com/dev/reference/mlr_measures_clust.dunn.md)
   : Dunn Index
 - [`mlr_measures_clust.dunn2`](https://mlr3cluster.mlr-org.com/dev/reference/mlr_measures_clust.dunn2.md)

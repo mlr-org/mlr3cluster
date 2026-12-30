@@ -2,6 +2,12 @@
 
 ## mlr3cluster (development version)
 
+- New measure `clust.dbcv` computes the density-based clustering
+  validation index with
+  [`dbscan::dbcv()`](https://michael.hahsler.net/dbscan/reference/dbcv.html),
+  which suits density-based learners because it does not favor convex
+  clusters and treats cluster 0 as noise.
+
 ## mlr3cluster 0.8.0
 
 CRAN release: 2026-12-19
