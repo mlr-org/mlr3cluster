@@ -85,15 +85,17 @@ the number of clusters. The predict method computes the cluster memberships for 
 <table class="table table"><tr><td>Id</td><td>Type</td><td>Default</td><td>Levels</td><td>Range</td></tr><tr><td>clusters</td><td>integer</td><td>-</td><td></td><td>\([1, \infty)\)</td></tr><tr><td>num_init</td><td>integer</td><td>1</td><td></td><td>\([1, \infty)\)</td></tr><tr><td>max_iters</td><td>integer</td><td>100</td><td></td><td>\([1, \infty)\)</td></tr><tr><td>initializer</td><td>character</td><td>kmeans++</td><td>optimal_init, quantile_init, kmeans++, random</td><td>-</td></tr><tr><td>verbose</td><td>logical</td><td>FALSE</td><td>TRUE, FALSE</td><td>-</td></tr><tr><td>CENTROIDS</td><td>untyped</td><td>NULL</td><td></td><td>-</td></tr><tr><td>tol</td><td>numeric</td><td>1e-04</td><td></td><td>\([0, \infty)\)</td></tr><tr><td>tol_optimal_init</td><td>numeric</td><td>0.3</td><td></td><td>\([0, \infty)\)</td></tr><tr><td>seed</td><td>integer</td><td>1</td><td></td><td>\((-\infty, \infty)\)</td></tr><tr><td>threads</td><td>integer</td><td>1</td><td></td><td>\([1, \infty)\)</td></tr></table></div>
     <div class="section level2">
     <h2 id="references">References<a class="anchor" aria-label="anchor" href="#references"></a></h2>
-    <p>Hartigan, A J, Wong, A M (1979).
+    <p>Hartigan JA, Wong MA (1979).
 “Algorithm AS 136: A K-means clustering algorithm.”
 <em>Journal of the Royal Statistical Society. Series C (Applied Statistics)</em>, <b>28</b>(1), 100–108.
 <a href="https://doi.org/10.2307/2346830" class="external-link">doi:10.2307/2346830</a>
 .</p>
-<p>Lloyd, P S (1982).
+<p>Lloyd SP (1982).
 “Least squares quantization in PCM.”
-<em>IEEE Transactions on Information Theory</em>, <b>28</b>(2), 129–137.</p>
-<p>Arthur, David, Vassilvitskii, Sergei (2007).
+<em>IEEE Transactions on Information Theory</em>, <b>28</b>(2), 129–137.
+<a href="https://doi.org/10.1109/TIT.1982.1056489" class="external-link">doi:10.1109/TIT.1982.1056489</a>
+.</p>
+<p>Arthur D, Vassilvitskii S (2007).
 “k-means++: the advantages of careful seeding.”
 In <em>Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms</em>, 1027–1035.</p>
     </div>

@@ -51,8 +51,8 @@ or with the associated sugar function
 
 ## References
 
-Hamerly, Greg, Elkan, Charles (2003). “Learning the k in k-means.” In
-*Advances in Neural Information Processing Systems*, volume 16.
+Hamerly G, Elkan C (2003). “Learning the k in k-means.” In *Advances in
+Neural Information Processing Systems*, volume 16.
 
 ## See also
 

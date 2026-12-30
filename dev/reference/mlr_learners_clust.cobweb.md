@@ -46,15 +46,17 @@ or with the associated sugar function
 
 ## References
 
-Witten, H I, Frank, Eibe (2002). “Data mining: practical machine
-learning tools and techniques with Java implementations.” *Acm Sigmod
-Record*, **31**(1), 76–77.
+Witten IH, Frank E (2005). *Data Mining: Practical Machine Learning
+Tools and Techniques*, 2nd edition. Morgan Kaufmann, San Francisco.
 
-Fisher, H D (1987). “Knowledge acquisition via incremental conceptual
-clustering.” *Machine learning*, **2**, 139–172.
+Fisher DH (1987). “Knowledge acquisition via incremental conceptual
+clustering.” *Machine learning*, **2**(2), 139–172.
+[doi:10.1007/BF00114265](https://doi.org/10.1007/BF00114265) .
 
-Gennari, H J, Langley, Pat, Fisher, Doug (1989). “Models of incremental
-concept formation.” *Artificial intelligence*, **40**(1-3), 11–61.
+Gennari JH, Langley P, Fisher D (1989). “Models of incremental concept
+formation.” *Artificial intelligence*, **40**(1-3), 11–61.
+[doi:10.1016/0004-3702(89)90046-5](https://doi.org/10.1016/0004-3702%2889%2990046-5)
+.
 
 ## See also
 

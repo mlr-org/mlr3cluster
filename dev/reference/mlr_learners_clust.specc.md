@@ -66,13 +66,14 @@ or with the associated sugar function
 
 ## References
 
-Karatzoglou, Alexandros, Smola, Alexandros, Hornik, Kurt, Zeileis, Achim
-(2004). “kernlab-an S4 package for kernel methods in R.” *Journal of
-statistical software*, **11**, 1–20.
+Karatzoglou A, Smola A, Hornik K, Zeileis A (2004). “kernlab – an S4
+package for kernel methods in R.” *Journal of statistical software*,
+**11**(9), 1–20.
+[doi:10.18637/jss.v011.i09](https://doi.org/10.18637/jss.v011.i09) .
 
-Ng, Y A, Jordan, I M, Weiss, Yair (2001). “On Spectral Clustering:
-Analysis and an Algorithm.” In *Advances in Neural Information
-Processing Systems*, volume 14.
+Ng AY, Jordan MI, Weiss Y (2001). “On Spectral Clustering: Analysis and
+an Algorithm.” In *Advances in Neural Information Processing Systems*,
+volume 14.
 
 ## See also
 

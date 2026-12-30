@@ -37,8 +37,8 @@ or with the associated sugar function
 
 ## References
 
-Caliński, Tadeusz, Harabasz, Jerzy (1974). “A dendrite method for
-cluster analysis.” *Communications in Statistics*, **3**(1), 1–27.
+Caliński T, Harabasz J (1974). “A dendrite method for cluster analysis.”
+*Communications in Statistics*, **3**(1), 1–27.
 [doi:10.1080/03610927408827101](https://doi.org/10.1080/03610927408827101)
 .
 

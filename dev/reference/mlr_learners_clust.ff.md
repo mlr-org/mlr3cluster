@@ -44,13 +44,13 @@ or with the associated sugar function
 
 ## References
 
-Witten, H I, Frank, Eibe (2002). “Data mining: practical machine
-learning tools and techniques with Java implementations.” *Acm Sigmod
-Record*, **31**(1), 76–77.
+Witten IH, Frank E (2005). *Data Mining: Practical Machine Learning
+Tools and Techniques*, 2nd edition. Morgan Kaufmann, San Francisco.
 
-Hochbaum, S D, Shmoys, B D (1985). “A best possible heuristic for the
+Hochbaum DS, Shmoys DB (1985). “A best possible heuristic for the
 k-center problem.” *Mathematics of operations research*, **10**(2),
 180–184.
+[doi:10.1287/moor.10.2.180](https://doi.org/10.1287/moor.10.2.180) .
 
 ## See also
 

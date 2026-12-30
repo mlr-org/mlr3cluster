@@ -52,12 +52,16 @@ or with the associated sugar function
 
 ## References
 
-Dimitriadou, Evgenia, Hornik, Kurt, Leisch, Friedrich, Meyer, David,
-Weingessel, Andreas (2008). “Misc functions of the Department of
-Statistics (e1071), TU Wien.” *R package*, **1**, 5–24.
+Meyer D, Dimitriadou E, Hornik K, Weingessel A, Leisch F (2025). *e1071:
+Misc Functions of the Department of Statistics, Probability Theory Group
+(Formerly: E1071), TU Wien*.
+[doi:10.32614/CRAN.package.e1071](https://doi.org/10.32614/CRAN.package.e1071)
+. R package version 1.7-17.
 
-Bezdek, C J (2013). *Pattern recognition with fuzzy objective function
-algorithms*. Springer Science & Business Media.
+Bezdek JC (1981). *Pattern Recognition with Fuzzy Objective Function
+Algorithms*. Plenum Press, New York.
+[doi:10.1007/978-1-4757-0450-1](https://doi.org/10.1007/978-1-4757-0450-1)
+.
 
 ## See also
 

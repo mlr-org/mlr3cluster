@@ -57,7 +57,7 @@ or with the associated sugar function
 
 ## References
 
-Leisch, Friedrich (2006). “A Toolbox for K-Centroids Cluster Analysis.”
+Leisch F (2006). “A Toolbox for K-Centroids Cluster Analysis.”
 *Computational Statistics & Data Analysis*, **51**(2), 526–544.
 [doi:10.1016/j.csda.2005.10.006](https://doi.org/10.1016/j.csda.2005.10.006)
 .

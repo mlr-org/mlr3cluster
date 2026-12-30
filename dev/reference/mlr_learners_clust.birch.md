@@ -42,13 +42,16 @@ or with the associated sugar function
 
 ## References
 
-Zhang, Tian, Ramakrishnan, Raghu, Livny, Miron (1996). “BIRCH: An
-Efficient Data Clustering Method for Very Large Databases.” *ACM sigmod
-record*, **25**(2), 103–114.
+Zhang T, Ramakrishnan R, Livny M (1996). “BIRCH: An Efficient Data
+Clustering Method for Very Large Databases.” *ACM sigmod record*,
+**25**(2), 103–114.
+[doi:10.1145/235968.233324](https://doi.org/10.1145/235968.233324) .
 
-Zhang, Tian, Ramakrishnan, Raghu, Livny, Miron (1997). “BIRCH: A new
-data clustering algorithm and its applications.” *Data Mining and
-Knowledge Discovery*, **1**, 141–182.
+Zhang T, Ramakrishnan R, Livny M (1997). “BIRCH: A new data clustering
+algorithm and its applications.” *Data Mining and Knowledge Discovery*,
+**1**(2), 141–182.
+[doi:10.1023/A:1009783824328](https://doi.org/10.1023/A%3A1009783824328)
+.
 
 Hahsler M, Bolaños M, Forrest J (2017). “Introduction to stream: An
 Extensible Framework for Data Stream Clustering Research with R.”

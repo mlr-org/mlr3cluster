@@ -58,9 +58,9 @@ or with the associated sugar function
 
 ## References
 
-Cheng, Yizong (1995). “Mean shift, mode seeking, and clustering.” *IEEE
+Cheng Y (1995). “Mean shift, mode seeking, and clustering.” *IEEE
 transactions on pattern analysis and machine intelligence*, **17**(8),
-790–799.
+790–799. [doi:10.1109/34.400568](https://doi.org/10.1109/34.400568) .
 
 ## See also
 

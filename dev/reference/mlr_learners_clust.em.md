@@ -54,13 +54,14 @@ or with the associated sugar function
 
 ## References
 
-Witten, H I, Frank, Eibe (2002). “Data mining: practical machine
-learning tools and techniques with Java implementations.” *Acm Sigmod
-Record*, **31**(1), 76–77.
+Witten IH, Frank E (2005). *Data Mining: Practical Machine Learning
+Tools and Techniques*, 2nd edition. Morgan Kaufmann, San Francisco.
 
-Dempster, P A, Laird, M N, Rubin, B D (1977). “Maximum likelihood from
+Dempster AP, Laird NM, Rubin DB (1977). “Maximum likelihood from
 incomplete data via the EM algorithm.” *Journal of the royal statistical
 society: series B (methodological)*, **39**(1), 1–22.
+[doi:10.1111/j.2517-6161.1977.tb01600.x](https://doi.org/10.1111/j.2517-6161.1977.tb01600.x)
+.
 
 ## See also
 

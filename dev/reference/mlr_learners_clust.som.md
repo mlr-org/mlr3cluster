@@ -77,14 +77,13 @@ or with the associated sugar function
 
 ## References
 
-Kohonen, Teuvo (1990). “The self-organizing map.” *Proceedings of the
-IEEE*, **78**(9), 1464–1480.
+Kohonen T (1990). “The self-organizing map.” *Proceedings of the IEEE*,
+**78**(9), 1464–1480.
 [doi:10.1109/5.58325](https://doi.org/10.1109/5.58325) .
 
-Wehrens, Ron, Kruisselbrink, Johannes (2018). “Flexible self-organizing
-maps in kohonen 3.0.” *Journal of Statistical Software*, **87**(7),
-1–18. [doi:10.18637/jss.v087.i07](https://doi.org/10.18637/jss.v087.i07)
-.
+Wehrens R, Kruisselbrink J (2018). “Flexible self-organizing maps in
+kohonen 3.0.” *Journal of Statistical Software*, **87**(7), 1–18.
+[doi:10.18637/jss.v087.i07](https://doi.org/10.18637/jss.v087.i07) .
 
 ## See also
 

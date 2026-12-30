@@ -4,6 +4,8 @@
 
 ## mlr3cluster 0.8.0
 
+CRAN release: 2026-12-19
+
 ### Breaking changes
 
 - [`as_task_clust()`](https://mlr3cluster.mlr-org.com/dev/reference/as_task_clust.md)

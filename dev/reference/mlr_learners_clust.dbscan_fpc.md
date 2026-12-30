@@ -44,9 +44,10 @@ or with the associated sugar function
 
 ## References
 
-Ester, Martin, Kriegel, Hans-Peter, Sander, Jörg, Xu, Xiaowei, others
-(1996). “A density-based algorithm for discovering clusters in large
-spatial databases with noise.” In *kdd*, volume 96 number 34, 226–231.
+Ester M, Kriegel H, Sander J, Xu X (1996). “A density-based algorithm
+for discovering clusters in large spatial databases with noise.” In
+*Proceedings of the Second International Conference on Knowledge
+Discovery and Data Mining*, 226–231.
 
 ## See also
 

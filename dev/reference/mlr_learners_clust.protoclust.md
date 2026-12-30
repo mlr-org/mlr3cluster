@@ -62,9 +62,11 @@ or with the associated sugar function
 
 ## References
 
-Bien, Jacob, Tibshirani, Robert (2011). “Hierarchical Clustering with
-Prototypes via Minimax Linkage.” *Journal of the American Statistical
-Association*, **106**(495), 1075–1084.
+Bien J, Tibshirani R (2011). “Hierarchical Clustering with Prototypes
+via Minimax Linkage.” *Journal of the American Statistical Association*,
+**106**(495), 1075–1084.
+[doi:10.1198/jasa.2011.tm10183](https://doi.org/10.1198/jasa.2011.tm10183)
+.
 
 ## See also
 

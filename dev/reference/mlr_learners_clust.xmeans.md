@@ -76,13 +76,12 @@ or with the associated sugar function
 
 ## References
 
-Witten, H I, Frank, Eibe (2002). “Data mining: practical machine
-learning tools and techniques with Java implementations.” *Acm Sigmod
-Record*, **31**(1), 76–77.
+Witten IH, Frank E (2005). *Data Mining: Practical Machine Learning
+Tools and Techniques*, 2nd edition. Morgan Kaufmann, San Francisco.
 
-Pelleg, Dan, Moore, W A, others (2000). “X-means: Extending k-means with
-efficient estimation of the number of clusters.” In *Icml*, volume 1,
-727–734.
+Pelleg D, Moore AW (2000). “X-means: Extending k-means with efficient
+estimation of the number of clusters.” In *Proceedings of the
+Seventeenth International Conference on Machine Learning*, 727–734.
 
 ## See also
 

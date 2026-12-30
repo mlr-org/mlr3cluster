@@ -58,18 +58,19 @@ or with the associated sugar function
 
 ## References
 
-Witten, H I, Frank, Eibe (2002). “Data mining: practical machine
-learning tools and techniques with Java implementations.” *Acm Sigmod
-Record*, **31**(1), 76–77.
+Witten IH, Frank E (2005). *Data Mining: Practical Machine Learning
+Tools and Techniques*, 2nd edition. Morgan Kaufmann, San Francisco.
 
-Forgy, W E (1965). “Cluster analysis of multivariate data: efficiency
+Forgy EW (1965). “Cluster analysis of multivariate data: efficiency
 versus interpretability of classifications.” *Biometrics*, **21**,
 768–769.
 
-Lloyd, P S (1982). “Least squares quantization in PCM.” *IEEE
-Transactions on Information Theory*, **28**(2), 129–137.
+Lloyd SP (1982). “Least squares quantization in PCM.” *IEEE Transactions
+on Information Theory*, **28**(2), 129–137.
+[doi:10.1109/TIT.1982.1056489](https://doi.org/10.1109/TIT.1982.1056489)
+.
 
-MacQueen, James (1967). “Some methods for classification and analysis of
+MacQueen J (1967). “Some methods for classification and analysis of
 multivariate observations.” In *Proceedings of the Fifth Berkeley
 Symposium on Mathematical Statistics and Probability*, volume 1,
 281–297.

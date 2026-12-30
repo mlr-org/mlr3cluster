@@ -51,7 +51,7 @@ or with the associated sugar function
 
 ## References
 
-Birant, Derya, Kut, Alp (2007). “ST-DBSCAN: An algorithm for clustering
+Birant D, Kut A (2007). “ST-DBSCAN: An algorithm for clustering
 spatial-temporal data.” *Data & Knowledge Engineering*, **60**(1),
 208–221.
 [doi:10.1016/j.datak.2006.01.013](https://doi.org/10.1016/j.datak.2006.01.013)

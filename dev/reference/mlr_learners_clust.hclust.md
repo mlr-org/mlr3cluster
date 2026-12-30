@@ -70,37 +70,43 @@ or with the associated sugar function
 
 ## References
 
-Becker, A R, Chambers, M J, Wilks, R A (1988). *The New S Language*.
-Wadsworth & Brooks/Cole.
+Becker RA, Chambers JM, Wilks AR (1988). *The New S Language*. Wadsworth
+& Brooks/Cole.
 
-Everitt, S B (1974). *Cluster Analysis*. Heinemann Educational Books.
+Everitt BS (1974). *Cluster Analysis*. Heinemann Educational Books.
 
-Hartigan, A J (1975). *Clustering Algorithms*. John Wiley & Sons.
+Hartigan JA (1975). *Clustering Algorithms*. John Wiley & Sons.
 
-Sneath, HA P, Sokal, R R (1973). *Numerical Taxonomy*. Freeman.
+Sneath PHA, Sokal RR (1973). *Numerical Taxonomy*. Freeman.
 
-Anderberg, R M (1973). *Cluster Analysis for Applications*. Academic
+Anderberg MR (1973). *Cluster Analysis for Applications*. Academic
 Press.
 
-Gordon, David A (1999). *Classification*, 2 edition. Chapman and Hall /
-CRC.
+Gordon AD (1999). *Classification*, 2nd edition. Chapman and Hall / CRC.
+[doi:10.1201/9780367805302](https://doi.org/10.1201/9780367805302) .
 
-Murtagh, Fionn (1985). “Multidimensional Clustering Algorithms.” In
-*COMPSTAT Lectures 4*. Physica-Verlag.
+Murtagh F (1985). “Multidimensional Clustering Algorithms.” In *COMPSTAT
+Lectures 4*. Physica-Verlag.
 
-McQuitty, L L (1966). “Similarity Analysis by Reciprocal Pairs for
+McQuitty LL (1966). “Similarity Analysis by Reciprocal Pairs for
 Discrete and Continuous Data.” *Educational and Psychological
 Measurement*, **26**(4), 825–831.
 [doi:10.1177/001316446602600402](https://doi.org/10.1177/001316446602600402)
 .
 
-Legendre, Pierre, Legendre, Louis (2012). *Numerical Ecology*, 3
-edition. Elsevier Science BV.
+Legendre P, Legendre L (2012). *Numerical Ecology*, 3rd edition.
+Elsevier Science BV.
 
-Murtagh, Fionn, Legendre, Pierre (2014). “Ward's Hierarchical
-Agglomerative Clustering Method: Which Algorithms Implement Ward's
-Criterion?” *Journal of Classification*, **31**, 274–295.
+Murtagh F, Legendre P (2014). “Ward's Hierarchical Agglomerative
+Clustering Method: Which Algorithms Implement Ward's Criterion?”
+*Journal of Classification*, **31**(3), 274–295.
 [doi:10.1007/s00357-014-9161-z](https://doi.org/10.1007/s00357-014-9161-z)
+.
+
+Ward JH (1963). “Hierarchical Grouping to Optimize an Objective
+Function.” *Journal of the American Statistical Association*,
+**58**(301), 236–244.
+[doi:10.1080/01621459.1963.10500845](https://doi.org/10.1080/01621459.1963.10500845)
 .
 
 ## See also

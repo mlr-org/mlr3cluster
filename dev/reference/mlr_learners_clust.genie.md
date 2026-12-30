@@ -60,13 +60,13 @@ or with the associated sugar function
 
 ## References
 
-Gagolewski, Marek, Bartoszuk, Maciej, Cena, Anna (2016). “Genie: A new,
-fast, and outlier-resistant hierarchical clustering algorithm.”
-*Information Sciences*, **363**, 8–23.
+Gagolewski M, Bartoszuk M, Cena A (2016). “Genie: A new, fast, and
+outlier-resistant hierarchical clustering algorithm.” *Information
+Sciences*, **363**, 8–23.
 [doi:10.1016/j.ins.2016.05.003](https://doi.org/10.1016/j.ins.2016.05.003)
 .
 
-Gagolewski, Marek (2021). “genieclust: Fast and robust hierarchical
+Gagolewski M (2021). “genieclust: Fast and robust hierarchical
 clustering.” *SoftwareX*, **15**, 100722.
 [doi:10.1016/j.softx.2021.100722](https://doi.org/10.1016/j.softx.2021.100722)
 .

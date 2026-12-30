@@ -52,17 +52,19 @@ or with the associated sugar function
 
 ## References
 
-Hartigan, A J, Wong, A M (1979). “Algorithm AS 136: A K-means clustering
+Hartigan JA, Wong MA (1979). “Algorithm AS 136: A K-means clustering
 algorithm.” *Journal of the Royal Statistical Society. Series C (Applied
 Statistics)*, **28**(1), 100–108.
 [doi:10.2307/2346830](https://doi.org/10.2307/2346830) .
 
-Lloyd, P S (1982). “Least squares quantization in PCM.” *IEEE
-Transactions on Information Theory*, **28**(2), 129–137.
+Lloyd SP (1982). “Least squares quantization in PCM.” *IEEE Transactions
+on Information Theory*, **28**(2), 129–137.
+[doi:10.1109/TIT.1982.1056489](https://doi.org/10.1109/TIT.1982.1056489)
+.
 
-Arthur, David, Vassilvitskii, Sergei (2007). “k-means++: the advantages
-of careful seeding.” In *Proceedings of the Eighteenth Annual ACM-SIAM
-Symposium on Discrete Algorithms*, 1027–1035.
+Arthur D, Vassilvitskii S (2007). “k-means++: the advantages of careful
+seeding.” In *Proceedings of the Eighteenth Annual ACM-SIAM Symposium on
+Discrete Algorithms*, 1027–1035.
 
 ## See also
 

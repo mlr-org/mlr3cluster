@@ -72,8 +72,9 @@ or with the associated sugar function
 
 ## References
 
-Kaufman, Leonard, Rousseeuw, J P (2009). *Finding groups in data: an
-introduction to cluster analysis*. John Wiley & Sons.
+Kaufman L, Rousseeuw PJ (1990). *Finding Groups in Data: An Introduction
+to Cluster Analysis*. John Wiley & Sons.
+[doi:10.1002/9780470316801](https://doi.org/10.1002/9780470316801) .
 
 ## See also
 

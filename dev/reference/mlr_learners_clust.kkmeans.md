@@ -64,12 +64,15 @@ or with the associated sugar function
 
 ## References
 
-Karatzoglou, Alexandros, Smola, Alexandros, Hornik, Kurt, Zeileis, Achim
-(2004). “kernlab-an S4 package for kernel methods in R.” *Journal of
-statistical software*, **11**, 1–20.
+Karatzoglou A, Smola A, Hornik K, Zeileis A (2004). “kernlab – an S4
+package for kernel methods in R.” *Journal of statistical software*,
+**11**(9), 1–20.
+[doi:10.18637/jss.v011.i09](https://doi.org/10.18637/jss.v011.i09) .
 
-Dhillon, S I, Guan, Yuqiang, Kulis, Brian (2004). *A unified view of
-kernel k-means, spectral clustering and graph cuts*. Citeseer.
+Dhillon IS, Guan Y, Kulis B (2004). “A unified view of kernel k-means,
+spectral clustering and graph cuts.” Technical Report TR-04-25,
+University of Texas at Austin, Department of Computer Sciences.
+<https://people.bu.edu/bkulis/pubs/spectral_techreport.pdf>.
 
 ## See also
 

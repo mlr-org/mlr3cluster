@@ -74,15 +74,25 @@ or with the associated sugar function
 
 ## References
 
-Reynolds, P A, Richards, Graeme, de la Iglesia, Beatriz, Rayward-Smith,
-J V (2006). “Clustering rules: a comparison of partitioning and
-hierarchical clustering algorithms.” *Journal of Mathematical Modelling
-and Algorithms*, **5**, 475–504.
+Reynolds AP, Richards G, de la Iglesia B, Rayward-Smith VJ (2006).
+“Clustering rules: a comparison of partitioning and hierarchical
+clustering algorithms.” *Journal of Mathematical Modelling and
+Algorithms*, **5**(4), 475–504.
+[doi:10.1007/s10852-005-9022-1](https://doi.org/10.1007/s10852-005-9022-1)
+.
 
-Schubert, Erich, Rousseeuw, J P (2019). “Faster k-medoids clustering:
-improving the PAM, CLARA, and CLARANS algorithms.” In *Similarity Search
-and Applications: 12th International Conference, SISAP 2019, Newark, NJ,
+Schubert E, Rousseeuw PJ (2019). “Faster k-medoids clustering: improving
+the PAM, CLARA, and CLARANS algorithms.” In *Similarity Search and
+Applications: 12th International Conference, SISAP 2019, Newark, NJ,
 USA, October 2–4, 2019, Proceedings 12*, 171–187. Springer.
+[doi:10.1007/978-3-030-32047-8_16](https://doi.org/10.1007/978-3-030-32047-8_16)
+.
+
+Schubert E, Rousseeuw PJ (2021). “Fast and eager k-medoids clustering:
+O(k) runtime improvement of the PAM, CLARA, and CLARANS algorithms.”
+*Information Systems*, **101**, 101804.
+[doi:10.1016/j.is.2021.101804](https://doi.org/10.1016/j.is.2021.101804)
+.
 
 ## See also
 

@@ -46,9 +46,11 @@ Hahsler M, Piekenbrock M, Doran D (2019). “dbscan: Fast Density-Based
 Clustering with R.” *Journal of Statistical Software*, **91**(1), 1–30.
 [doi:10.18637/jss.v091.i01](https://doi.org/10.18637/jss.v091.i01) .
 
-Campello, JGB R, Moulavi, Davoud, Sander, Jörg (2013). “Density-based
-clustering based on hierarchical density estimates.” In *Pacific-Asia
-conference on knowledge discovery and data mining*, 160–172. Springer.
+Campello RJGB, Moulavi D, Sander J (2013). “Density-based clustering
+based on hierarchical density estimates.” In *Pacific-Asia conference on
+knowledge discovery and data mining*, 160–172. Springer.
+[doi:10.1007/978-3-642-37456-2_14](https://doi.org/10.1007/978-3-642-37456-2_14)
+.
 
 ## See also
 

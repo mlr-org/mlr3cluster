@@ -69,13 +69,21 @@ or with the associated sugar function
 
 ## References
 
-Scrucca, Luca, Fop, Michael, Murphy, Brendan T, Raftery, E A (2016).
-“mclust 5: clustering, classification and density estimation using
-Gaussian finite mixture models.” *The R journal*, **8**(1), 289.
+Scrucca L, Fraley C, Murphy TB, Raftery AE (2023). *Model-Based
+Clustering, Classification, and Density Estimation Using mclust in R*.
+Chapman and Hall/CRC.
+[doi:10.1201/9781003277965](https://doi.org/10.1201/9781003277965) .
 
-Fraley, Chris, Raftery, E A (2002). “Model-based clustering,
-discriminant analysis, and density estimation.” *Journal of the American
-statistical Association*, **97**(458), 611–631.
+Scrucca L, Fop M, Murphy TB, Raftery AE (2016). “mclust 5: clustering,
+classification and density estimation using Gaussian finite mixture
+models.” *The R journal*, **8**(1), 289–317.
+[doi:10.32614/RJ-2016-021](https://doi.org/10.32614/RJ-2016-021) .
+
+Fraley C, Raftery AE (2002). “Model-based clustering, discriminant
+analysis, and density estimation.” *Journal of the American statistical
+Association*, **97**(458), 611–631.
+[doi:10.1198/016214502760047131](https://doi.org/10.1198/016214502760047131)
+.
 
 ## See also
 

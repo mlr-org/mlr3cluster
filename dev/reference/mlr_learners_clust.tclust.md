@@ -88,14 +88,14 @@ or with the associated sugar function
 
 ## References
 
-García-Escudero, A L, Gordaliza, Alfonso, Matrán, Carlos, Mayo-Iscar,
-Agustín (2008). “A general trimming approach to robust cluster
-analysis.” *The Annals of Statistics*, **36**(3), 1324–1345.
+García-Escudero LA, Gordaliza A, Matrán C, Mayo-Iscar A (2008). “A
+general trimming approach to robust cluster analysis.” *The Annals of
+Statistics*, **36**(3), 1324–1345.
 [doi:10.1214/07-AOS515](https://doi.org/10.1214/07-AOS515) .
 
-Fritz, Heinrich, García-Escudero, A L, Mayo-Iscar, Agustín (2012).
-“tclust: An R package for a trimming approach to cluster analysis.”
-*Journal of Statistical Software*, **47**(12), 1–26.
+Fritz H, García-Escudero LA, Mayo-Iscar A (2012). “tclust: An R package
+for a trimming approach to cluster analysis.” *Journal of Statistical
+Software*, **47**(12), 1–26.
 [doi:10.18637/jss.v047.i12](https://doi.org/10.18637/jss.v047.i12) .
 
 ## See also

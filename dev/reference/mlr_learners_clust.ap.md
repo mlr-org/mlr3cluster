@@ -70,12 +70,15 @@ or with the associated sugar function
 
 ## References
 
-Bodenhofer, Ulrich, Kothmeier, Andreas, Hochreiter, Sepp (2011).
-“APCluster: an R package for affinity propagation clustering.”
-*Bioinformatics*, **27**(17), 2463–2464.
+Bodenhofer U, Kothmeier A, Hochreiter S (2011). “APCluster: an R package
+for affinity propagation clustering.” *Bioinformatics*, **27**(17),
+2463–2464.
+[doi:10.1093/bioinformatics/btr406](https://doi.org/10.1093/bioinformatics/btr406)
+.
 
-Frey, J B, Dueck, Delbert (2007). “Clustering by passing messages
-between data points.” *science*, **315**(5814), 972–976.
+Frey BJ, Dueck D (2007). “Clustering by passing messages between data
+points.” *science*, **315**(5814), 972–976.
+[doi:10.1126/science.1136800](https://doi.org/10.1126/science.1136800) .
 
 ## See also
 

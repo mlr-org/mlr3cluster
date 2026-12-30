@@ -38,7 +38,7 @@ or with the associated sugar function
 
 ## References
 
-Davies, L D, Bouldin, W D (1979). “A cluster separation measure.” *IEEE
+Davies DL, Bouldin DW (1979). “A cluster separation measure.” *IEEE
 Transactions on Pattern Analysis and Machine Intelligence*,
 **PAMI-1**(2), 224–227.
 [doi:10.1109/TPAMI.1979.4766909](https://doi.org/10.1109/TPAMI.1979.4766909)

@@ -67,14 +67,14 @@ or with the associated sugar function
 
 ## References
 
-Leisch, Friedrich (2004). “FlexMix: A General Framework for Finite
-Mixture Models and Latent Class Regression in R.” *Journal of
-Statistical Software*, **11**(8), 1–18.
+Leisch F (2004). “FlexMix: A General Framework for Finite Mixture Models
+and Latent Class Regression in R.” *Journal of Statistical Software*,
+**11**(8), 1–18.
 [doi:10.18637/jss.v011.i08](https://doi.org/10.18637/jss.v011.i08) .
 
-Grün, Bettina, Leisch, Friedrich (2008). “FlexMix Version 2: Finite
-Mixtures with Concomitant Variables and Varying and Constant
-Parameters.” *Journal of Statistical Software*, **28**(4), 1–35.
+Grün B, Leisch F (2008). “FlexMix Version 2: Finite Mixtures with
+Concomitant Variables and Varying and Constant Parameters.” *Journal of
+Statistical Software*, **28**(4), 1–35.
 [doi:10.18637/jss.v028.i04](https://doi.org/10.18637/jss.v028.i04) .
 
 ## See also

@@ -39,9 +39,8 @@ with the associated sugar function
 
 ## References
 
-Berry, Brian J (1979). “Interactive Data Analysis: A Practical Primer.”
-*Journal of the Royal Statistical Society: Series C (Applied
-Statistics)*, **28**, 181.
+McNeil DR (1977). *Interactive Data Analysis: A Practical Primer*. John
+Wiley & Sons.
 
 ## See also
 

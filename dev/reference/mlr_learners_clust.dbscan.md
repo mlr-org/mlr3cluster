@@ -50,9 +50,10 @@ Hahsler M, Piekenbrock M, Doran D (2019). “dbscan: Fast Density-Based
 Clustering with R.” *Journal of Statistical Software*, **91**(1), 1–30.
 [doi:10.18637/jss.v091.i01](https://doi.org/10.18637/jss.v091.i01) .
 
-Ester, Martin, Kriegel, Hans-Peter, Sander, Jörg, Xu, Xiaowei, others
-(1996). “A density-based algorithm for discovering clusters in large
-spatial databases with noise.” In *kdd*, volume 96 number 34, 226–231.
+Ester M, Kriegel H, Sander J, Xu X (1996). “A density-based algorithm
+for discovering clusters in large spatial databases with noise.” In
+*Proceedings of the Second International Conference on Knowledge
+Discovery and Data Mining*, 226–231.
 
 ## See also
 

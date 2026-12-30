@@ -62,14 +62,13 @@ or with the associated sugar function
 
 ## References
 
-Banerjee, Arindam, Dhillon, S I, Ghosh, Joydeep, Sra, Suvrit (2005).
-“Clustering on the Unit Hypersphere using von Mises-Fisher
-Distributions.” *Journal of Machine Learning Research*, **6**(46),
-1345–1382.
+Banerjee A, Dhillon IS, Ghosh J, Sra S (2005). “Clustering on the Unit
+Hypersphere using von Mises-Fisher Distributions.” *Journal of Machine
+Learning Research*, **6**(46), 1345–1382.
 
-Hornik, Kurt, Grün, Bettina (2014). “movMF: An R Package for Fitting
-Mixtures of von Mises-Fisher Distributions.” *Journal of Statistical
-Software*, **58**(10), 1–31.
+Hornik K, Grün B (2014). “movMF: An R Package for Fitting Mixtures of
+von Mises-Fisher Distributions.” *Journal of Statistical Software*,
+**58**(10), 1–31.
 [doi:10.18637/jss.v058.i10](https://doi.org/10.18637/jss.v058.i10) .
 
 ## See also

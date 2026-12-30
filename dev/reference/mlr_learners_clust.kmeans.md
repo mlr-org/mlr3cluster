@@ -47,19 +47,21 @@ or with the associated sugar function
 
 ## References
 
-Forgy, W E (1965). “Cluster analysis of multivariate data: efficiency
+Forgy EW (1965). “Cluster analysis of multivariate data: efficiency
 versus interpretability of classifications.” *Biometrics*, **21**,
 768–769.
 
-Hartigan, A J, Wong, A M (1979). “Algorithm AS 136: A K-means clustering
+Hartigan JA, Wong MA (1979). “Algorithm AS 136: A K-means clustering
 algorithm.” *Journal of the Royal Statistical Society. Series C (Applied
 Statistics)*, **28**(1), 100–108.
 [doi:10.2307/2346830](https://doi.org/10.2307/2346830) .
 
-Lloyd, P S (1982). “Least squares quantization in PCM.” *IEEE
-Transactions on Information Theory*, **28**(2), 129–137.
+Lloyd SP (1982). “Least squares quantization in PCM.” *IEEE Transactions
+on Information Theory*, **28**(2), 129–137.
+[doi:10.1109/TIT.1982.1056489](https://doi.org/10.1109/TIT.1982.1056489)
+.
 
-MacQueen, James (1967). “Some methods for classification and analysis of
+MacQueen J (1967). “Some methods for classification and analysis of
 multivariate observations.” In *Proceedings of the Fifth Berkeley
 Symposium on Mathematical Statistics and Probability*, volume 1,
 281–297.

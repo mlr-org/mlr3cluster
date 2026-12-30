@@ -44,8 +44,8 @@ or with the associated sugar function
 
 ## References
 
-Dunn, C J (1974). “Well-separated clusters and optimal fuzzy
-partitions.” *Journal of Cybernetics*, **4**(1), 95–104.
+Dunn JC (1974). “Well-separated clusters and optimal fuzzy partitions.”
+*Journal of Cybernetics*, **4**(1), 95–104.
 [doi:10.1080/01969727408546059](https://doi.org/10.1080/01969727408546059)
 .
 

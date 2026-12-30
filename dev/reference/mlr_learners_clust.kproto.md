@@ -74,9 +74,11 @@ or with the associated sugar function
 
 ## References
 
-Huang, Zhexue (1998). “Extensions to the k-Means Algorithm for
-Clustering Large Data Sets with Categorical Values.” *Data Mining and
-Knowledge Discovery*, **2**(3), 283–304.
+Huang Z (1998). “Extensions to the k-Means Algorithm for Clustering
+Large Data Sets with Categorical Values.” *Data Mining and Knowledge
+Discovery*, **2**(3), 283–304.
+[doi:10.1023/A:1009769707641](https://doi.org/10.1023/A%3A1009769707641)
+.
 
 ## See also
 

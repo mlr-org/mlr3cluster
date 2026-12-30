@@ -57,8 +57,9 @@ or with the associated sugar function
 
 ## References
 
-Sculley, David (2010). “Web-scale k-means clustering.” In *Proceedings
-of the 19th international conference on World wide web*, 1177–1178.
+Sculley D (2010). “Web-scale k-means clustering.” In *Proceedings of the
+19th international conference on World wide web*, 1177–1178.
+[doi:10.1145/1772690.1772862](https://doi.org/10.1145/1772690.1772862) .
 
 ## See also
 

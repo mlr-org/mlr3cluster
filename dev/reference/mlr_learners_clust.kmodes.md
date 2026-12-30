@@ -64,8 +64,8 @@ or with the associated sugar function
 
 ## References
 
-Huang, Zhexue (1997). “A Fast Clustering Algorithm to Cluster Very Large
-Categorical Data Sets in Data Mining.” In *Data Mining: Techniques and
+Huang Z (1997). “A Fast Clustering Algorithm to Cluster Very Large
+Categorical Data Sets in Data Mining.” In *KDD: Techniques and
 Applications*, 21–34.
 
 ## See also
