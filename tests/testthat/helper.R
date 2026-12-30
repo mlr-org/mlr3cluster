@@ -30,3 +30,12 @@ s4_local = function(method) {
 weka_args = function(clusterer) {
   chartr("-", "_", sub("^-", "", RWeka::WOW(clusterer)$Name))
 }
+
+# a task with weights, and the task obtained by repeating each row according to its weight
+weighted_tasks = function(data) {
+  w = rep_len(1:3, nrow(data))
+  rows = rep(seq_row(data), w)
+  weighted = as_task_clust(cbind(data, w = w))
+  weighted$set_col_roles("w", roles = "weights_learner")
+  list(weighted = weighted, repeated = as_task_clust(data[rows]), first = which(!duplicated(rows)))
+}

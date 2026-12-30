@@ -30,11 +30,6 @@ LearnerClustSTDBSCAN = R6Class(
         eps_spatial = p_dbl(0, tags = c("train", "required")),
         eps_temporal = p_dbl(0, tags = c("train", "required")),
         min_pts = p_int(1L, tags = c("train", "required")),
-        weights = p_uty(
-          default = NULL,
-          tags = "train",
-          custom_check = crate(function(x) check_numeric(x, null.ok = TRUE))
-        ),
         borderPoints = p_lgl(default = TRUE, tags = "train"),
         search = p_fct(c("kdtree", "linear", "dist", "bdtree"), default = "kdtree", tags = "train"),
         bucketSize = p_int(1L, default = 10L, tags = "train", depends = quote(search %in% c("kdtree", "bdtree"))),
@@ -52,7 +47,7 @@ LearnerClustSTDBSCAN = R6Class(
         feature_types = c("integer", "numeric"),
         predict_types = "partition",
         param_set = param_set,
-        properties = c("density", "exclusive", "partial"),
+        properties = c("density", "exclusive", "partial", "weights"),
         packages = "stdbscan",
         man = "mlr3cluster::mlr_learners_clust.stdbscan",
         label = "ST-DBSCAN"
@@ -78,6 +73,7 @@ LearnerClustSTDBSCAN = R6Class(
         )
       }
       pv = self$param_set$get_values(tags = "train")
+      pv$weights = private$.get_weights(task)
       data = task$data()
       m = invoke(stdbscan::st_dbscan, data = as.matrix(data), .args = pv)
       if (self$save_assignments) {

@@ -11,6 +11,7 @@ test_that("paramtest", {
   learner = lrn("clust.dbscan")
   exclude = c(
     "x", # handled by mlr3
+    "weights", # handled by mlr3
     "query", # only for neighbor searches
     "sort" # only for neighbor searches
   )
@@ -45,4 +46,15 @@ test_that("predicting works when all training observations are noise", {
   learner = lrn("clust.dbscan", eps = 0.01)$train(task)
   expect_identical(learner$assignments, integer(task$nrow))
   expect_identical(learner$predict(task)$partition, integer(task$nrow))
+})
+
+test_that("weights are respected", {
+  tasks = weighted_tasks(tsk("usarrests")$data())
+  learner = lrn("clust.dbscan", eps = 20, minPts = 10L)
+
+  weighted = learner$train(tasks$weighted)$assignments
+  expect_identical(weighted, learner$train(tasks$repeated)$assignments[tasks$first])
+
+  learner$use_weights = "ignore"
+  expect_false(identical(weighted, learner$train(tasks$weighted)$assignments))
 })

@@ -13,6 +13,7 @@ clusters.
 Observations are partitioned by maximizing cosine similarity to cluster prototypes. Predictions on new data assign
 each observation to the prototype with the highest cosine similarity. Rows with zero norm are not allowed by
 \code{\link[skmeans:skmeans]{skmeans::skmeans()}}.
+Observation weights are only supported by the methods \code{"genetic"} and \code{"pclust"}.
 }
 \section{Dictionary}{
 
@@ -39,7 +40,6 @@ lrn("clust.skmeans")
    k \tab integer \tab - \tab  \tab \eqn{[2, \infty)}{[2, Inf)} \cr
    method \tab character \tab - \tab genetic, pclust, CLUTO, gmeans, LIH, LIHC \tab - \cr
    m \tab numeric \tab 1 \tab  \tab \eqn{[1, \infty)}{[1, Inf)} \cr
-   weights \tab untyped \tab 1 \tab  \tab - \cr
    start \tab untyped \tab "p" \tab  \tab - \cr
    maxiter \tab integer \tab - \tab  \tab \eqn{[1, \infty)}{[1, Inf)} \cr
    nruns \tab integer \tab - \tab  \tab \eqn{[1, \infty)}{[1, Inf)} \cr

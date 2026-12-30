@@ -10,7 +10,7 @@ test_that("autotest", {
 
 test_that("paramtest", {
   learner = lrn("clust.cmeans")
-  result = run_paramtest(learner, e1071::cmeans, exclude = "x", tag = "train")
+  result = run_paramtest(learner, e1071::cmeans, exclude = c("x", "weights"), tag = "train")
   expect_true(result, info = result$error)
 })
 
@@ -45,11 +45,21 @@ test_that("Learner properties are respected", {
   }
 })
 
-test_that("weights accept zeros but need a positive element", {
-  task = tsk("usarrests")
-  learner = lrn("clust.cmeans", weights = c(0, 0, rep(1, 48)))
-  expect_prediction_clust(learner$train(task)$predict(task), learner)
+test_that("weights are respected", {
+  data = tsk("usarrests")$data()
+  tasks = weighted_tasks(data)
+  learner = lrn("clust.cmeans", centers = data[c(1L, 6L)], iter.max = 1000L)
 
-  expect_error(lrn("clust.cmeans", weights = c(-1, 1)), "non-negative")
-  expect_error(lrn("clust.cmeans", weights = 0), "positive element")
+  centers = learner$train(tasks$weighted)$model$centers
+  expect_equal(centers, learner$train(tasks$repeated)$model$centers, tolerance = 1e-4)
+
+  learner$use_weights = "ignore"
+  unweighted = learner$train(tasks$weighted)$model$centers
+  expect_equal(unweighted, learner$train(tsk("usarrests"))$model$centers)
+  expect_false(isTRUE(all.equal(centers, unweighted, tolerance = 1e-4)))
+})
+
+test_that("weights are subset during resampling", {
+  task = weighted_tasks(tsk("usarrests")$data())$weighted
+  expect_no_error(resample(task, lrn("clust.cmeans"), rsmp("cv", folds = 3L)))
 })

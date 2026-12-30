@@ -22,6 +22,7 @@ test_that("paramtest", {
   learner = lrn("clust.stdbscan")
   exclude = c(
     "data", # handled by mlr3
+    "weights", # handled by mlr3
     "x", # set by stdbscan::st_dbscan()
     "eps", # set by stdbscan::st_dbscan()
     "minPts", # set by stdbscan::st_dbscan()
@@ -76,4 +77,15 @@ test_that("predicting works when all training observations are noise", {
   learner = lrn("clust.stdbscan", eps_spatial = 1, eps_temporal = 1, min_pts = 2L)$train(task)
   expect_identical(learner$assignments, integer(task$nrow))
   expect_identical(learner$predict(task)$partition, integer(task$nrow))
+})
+
+test_that("weights are respected", {
+  tasks = weighted_tasks(data.table(x = datasets::USArrests$Assault, y = datasets::USArrests$UrbanPop, z = 0))
+  learner = lrn("clust.stdbscan", eps_spatial = 20, eps_temporal = 1, min_pts = 10L)
+
+  weighted = learner$train(tasks$weighted)$assignments
+  expect_identical(weighted, learner$train(tasks$repeated)$assignments[tasks$first])
+
+  learner$use_weights = "ignore"
+  expect_false(identical(weighted, learner$train(tasks$weighted)$assignments))
 })

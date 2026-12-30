@@ -34,17 +34,6 @@ LearnerClustCMeans = R6Class(
         method = p_fct(c("cmeans", "ufcl"), default = "cmeans", tags = "train"),
         m = p_dbl(1, default = 2, tags = "train"),
         rate.par = p_dbl(0, 1, tags = "train", depends = quote(method == "ufcl")),
-        weights = p_uty(
-          default = 1L,
-          tags = "train",
-          custom_check = crate(function(x) {
-            if (test_numeric(x, lower = 0, any.missing = FALSE, min.len = 1L) && any(x > 0)) {
-              TRUE
-            } else {
-              "`weights` must be a non-negative numeric vector with at least one positive element"
-            }
-          })
-        ),
         control = p_uty(tags = "train")
       )
 
@@ -53,7 +42,7 @@ LearnerClustCMeans = R6Class(
         feature_types = c("logical", "integer", "numeric"),
         predict_types = c("partition", "prob"),
         param_set = param_set,
-        properties = c("partitional", "fuzzy", "complete"),
+        properties = c("partitional", "fuzzy", "complete", "weights"),
         packages = c("e1071", "clue"),
         man = "mlr3cluster::mlr_learners_clust.cmeans",
         label = "Fuzzy C-Means"
@@ -64,6 +53,7 @@ LearnerClustCMeans = R6Class(
   private = list(
     .train = function(task) {
       pv = self$param_set$get_values(tags = "train")
+      pv$weights = private$.get_weights(task)
       pv$centers = assert_centers_param(pv$centers, task, "centers")
 
       m = invoke(e1071::cmeans, x = task$data(), .args = pv, .opts = allow_partial_matching)

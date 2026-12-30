@@ -1,6 +1,16 @@
 # mlr3cluster (development version)
 
+## Breaking changes
+
+* `clust.cmeans`, `clust.dbscan`, `clust.skmeans`, and `clust.stdbscan` no longer have a `weights` parameter. Assign the column role `weights_learner` in the task instead, e.g. `task$set_col_roles("w", roles = "weights_learner")`.
+
+## New features
+
+* `clust.cmeans`, `clust.dbscan`, `clust.skmeans`, and `clust.stdbscan` now support observation weights from the task, which are subset correctly during resampling.
 * New measure `clust.dbcv` computes the density-based clustering validation index with `dbscan::dbcv()`, which suits density-based learners because it does not favor convex clusters and treats cluster 0 as noise.
+
+## Bug fixes
+
 * `clust.dbscan`, `clust.dbscan_fpc`, `clust.hdbscan`, `clust.optics`, and `clust.stdbscan` now predict noise when all training observations are noise, instead of raising an error.
 
 # mlr3cluster 0.8.0

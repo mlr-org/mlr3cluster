@@ -26,11 +26,6 @@ LearnerClustDBSCAN = R6Class(
       param_set = ps(
         eps = p_dbl(0, tags = c("train", "required")),
         minPts = p_int(0L, default = 5L, tags = "train"),
-        weights = p_uty(
-          default = NULL,
-          tags = "train",
-          custom_check = crate(function(x) check_numeric(x, null.ok = TRUE))
-        ),
         borderPoints = p_lgl(default = TRUE, tags = "train"),
         search = p_fct(c("kdtree", "linear", "dist", "bdtree"), default = "kdtree", tags = "train"),
         bucketSize = p_int(1L, default = 10L, tags = "train", depends = quote(search %in% c("kdtree", "bdtree"))),
@@ -54,7 +49,7 @@ LearnerClustDBSCAN = R6Class(
         feature_types = c("logical", "integer", "numeric"),
         predict_types = "partition",
         param_set = param_set,
-        properties = c("density", "exclusive", "partial"),
+        properties = c("density", "exclusive", "partial", "weights"),
         packages = "dbscan",
         man = "mlr3cluster::mlr_learners_clust.dbscan",
         label = "DBSCAN"
@@ -74,6 +69,7 @@ LearnerClustDBSCAN = R6Class(
   private = list(
     .train = function(task) {
       pv = self$param_set$get_values(tags = "train")
+      pv$weights = private$.get_weights(task)
       data = as_numeric_matrix(task$data())
       m = invoke(dbscan::dbscan, x = data, .args = pv)
       if (self$save_assignments) {
