@@ -12,6 +12,7 @@
 ## Bug fixes
 
 * `clust.dbscan`, `clust.dbscan_fpc`, `clust.hdbscan`, `clust.optics`, and `clust.stdbscan` now predict noise when all training observations are noise, instead of raising an error.
+* `clust.xmeans` now supports marshaling, so its models can be used after parallel resampling, encapsulated training, or saving to disk.
 
 # mlr3cluster 0.8.0
 

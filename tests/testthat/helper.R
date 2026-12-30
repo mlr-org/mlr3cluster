@@ -39,3 +39,9 @@ weighted_tasks = function(data) {
   weighted$set_col_roles("w", roles = "weights_learner")
   list(weighted = weighted, repeated = as_task_clust(data[rows]), first = which(!duplicated(rows)))
 }
+
+compare_proxy.jobjRef = function(x, path = "x") {
+  list(object = list(class = x@jclass, content = x$toString()), path = path)
+}
+
+registerS3method("compare_proxy", "jobjRef", compare_proxy.jobjRef, envir = asNamespace("waldo"))

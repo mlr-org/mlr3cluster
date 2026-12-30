@@ -41,3 +41,14 @@ test_that("Learner properties are respected", {
     expect_prediction_clust(p, learner)
   }
 })
+
+test_that("marshaled model can be serialized", {
+  task = tsk("usarrests")
+  learner = lrn("clust.xmeans")$train(task)
+  partition = learner$predict(task)$partition
+
+  learner$marshal()
+  learner = unserialize(serialize(learner, NULL))
+  learner$unmarshal()
+  expect_identical(learner$predict(task)$partition, partition)
+})
