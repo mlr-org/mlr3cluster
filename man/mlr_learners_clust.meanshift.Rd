@@ -77,9 +77,10 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Cheng, Yizong (1995).
+Cheng Y (1995).
 \dQuote{Mean shift, mode seeking, and clustering.}
 \emph{IEEE transactions on pattern analysis and machine intelligence}, \bold{17}(8), 790--799.
+\doi{10.1109/34.400568}.
 }
 \seealso{
 \itemize{

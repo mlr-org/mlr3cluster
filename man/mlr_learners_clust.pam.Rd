@@ -88,14 +88,21 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Reynolds, P A, Richards, Graeme, de la Iglesia, Beatriz, Rayward-Smith, J V (2006).
+Reynolds AP, Richards G, de la Iglesia B, Rayward-Smith VJ (2006).
 \dQuote{Clustering rules: a comparison of partitioning and hierarchical clustering algorithms.}
-\emph{Journal of Mathematical Modelling and Algorithms}, \bold{5}, 475--504.
+\emph{Journal of Mathematical Modelling and Algorithms}, \bold{5}(4), 475--504.
+\doi{10.1007/s10852-005-9022-1}.
 
-Schubert, Erich, Rousseeuw, J P (2019).
+Schubert E, Rousseeuw PJ (2019).
 \dQuote{Faster k-medoids clustering: improving the PAM, CLARA, and CLARANS algorithms.}
 In \emph{Similarity Search and Applications: 12th International Conference, SISAP 2019, Newark, NJ, USA, October 2--4, 2019, Proceedings 12}, 171--187.
 Springer.
+\doi{10.1007/978-3-030-32047-8_16}.
+
+Schubert E, Rousseeuw PJ (2021).
+\dQuote{Fast and eager k-medoids clustering: O(k) runtime improvement of the PAM, CLARA, and CLARANS algorithms.}
+\emph{Information Systems}, \bold{101}, 101804.
+\doi{10.1016/j.is.2021.101804}.
 }
 \seealso{
 \itemize{

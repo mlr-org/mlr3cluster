@@ -32,9 +32,9 @@ tsk("usarrests")
 }
 
 \references{
-Berry, Brian J (1979).
-\dQuote{Interactive Data Analysis: A Practical Primer.}
-\emph{Journal of the Royal Statistical Society: Series C (Applied Statistics)}, \bold{28}, 181.
+McNeil DR (1977).
+\emph{Interactive Data Analysis: A Practical Primer}.
+John Wiley & Sons.
 }
 \seealso{
 \itemize{

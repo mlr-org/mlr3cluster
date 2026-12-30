@@ -54,9 +54,10 @@ Hahsler M, Piekenbrock M, Doran D (2019).
 \emph{Journal of Statistical Software}, \bold{91}(1), 1--30.
 \doi{10.18637/jss.v091.i01}.
 
-Ankerst, Mihael, Breunig, M M, Kriegel, Hans-Peter, Sander, Jörg (1999).
+Ankerst M, Breunig MM, Kriegel H, Sander J (1999).
 \dQuote{OPTICS: Ordering points to identify the clustering structure.}
 \emph{ACM Sigmod record}, \bold{28}(2), 49--60.
+\doi{10.1145/304181.304187}.
 }
 \seealso{
 \itemize{

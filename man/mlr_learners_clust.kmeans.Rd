@@ -64,20 +64,21 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Forgy, W E (1965).
+Forgy EW (1965).
 \dQuote{Cluster analysis of multivariate data: efficiency versus interpretability of classifications.}
 \emph{Biometrics}, \bold{21}, 768--769.
 
-Hartigan, A J, Wong, A M (1979).
+Hartigan JA, Wong MA (1979).
 \dQuote{Algorithm AS 136: A K-means clustering algorithm.}
 \emph{Journal of the Royal Statistical Society. Series C (Applied Statistics)}, \bold{28}(1), 100--108.
 \doi{10.2307/2346830}.
 
-Lloyd, P S (1982).
+Lloyd SP (1982).
 \dQuote{Least squares quantization in PCM.}
 \emph{IEEE Transactions on Information Theory}, \bold{28}(2), 129--137.
+\doi{10.1109/TIT.1982.1056489}.
 
-MacQueen, James (1967).
+MacQueen J (1967).
 \dQuote{Some methods for classification and analysis of multivariate observations.}
 In \emph{Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability}, volume 1, 281--297.
 }

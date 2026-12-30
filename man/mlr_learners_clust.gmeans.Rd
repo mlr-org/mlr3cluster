@@ -69,7 +69,7 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Hamerly, Greg, Elkan, Charles (2003).
+Hamerly G, Elkan C (2003).
 \dQuote{Learning the k in k-means.}
 In \emph{Advances in Neural Information Processing Systems}, volume 16.
 }

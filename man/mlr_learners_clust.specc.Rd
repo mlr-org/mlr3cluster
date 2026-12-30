@@ -84,11 +84,12 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Karatzoglou, Alexandros, Smola, Alexandros, Hornik, Kurt, Zeileis, Achim (2004).
-\dQuote{kernlab-an S4 package for kernel methods in R.}
-\emph{Journal of statistical software}, \bold{11}, 1--20.
+Karatzoglou A, Smola A, Hornik K, Zeileis A (2004).
+\dQuote{kernlab -- an S4 package for kernel methods in R.}
+\emph{Journal of statistical software}, \bold{11}(9), 1--20.
+\doi{10.18637/jss.v011.i09}.
 
-Ng, Y A, Jordan, I M, Weiss, Yair (2001).
+Ng AY, Jordan MI, Weiss Y (2001).
 \dQuote{On Spectral Clustering: Analysis and an Algorithm.}
 In \emph{Advances in Neural Information Processing Systems}, volume 14.
 }

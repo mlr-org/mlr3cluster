@@ -73,7 +73,7 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Leisch, Friedrich (2006).
+Leisch F (2006).
 \dQuote{A Toolbox for K-Centroids Cluster Analysis.}
 \emph{Computational Statistics & Data Analysis}, \bold{51}(2), 526--544.
 \doi{10.1016/j.csda.2005.10.006}.

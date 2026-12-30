@@ -95,9 +95,10 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Huang, Zhexue (1998).
+Huang Z (1998).
 \dQuote{Extensions to the k-Means Algorithm for Clustering Large Data Sets with Categorical Values.}
 \emph{Data Mining and Knowledge Discovery}, \bold{2}(3), 283--304.
+\doi{10.1023/A:1009769707641}.
 }
 \seealso{
 \itemize{

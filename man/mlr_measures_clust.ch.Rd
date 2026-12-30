@@ -33,7 +33,7 @@ msr("clust.ch")
 }
 
 \references{
-Caliński, Tadeusz, Harabasz, Jerzy (1974).
+Caliński T, Harabasz J (1974).
 \dQuote{A dendrite method for cluster analysis.}
 \emph{Communications in Statistics}, \bold{3}(1), 1--27.
 \doi{10.1080/03610927408827101}.

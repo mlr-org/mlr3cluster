@@ -13,7 +13,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("witten2002data", "fisher1987knowledge", "gennari1989models")`
+#' `r format_bib("witten2005data", "fisher1987knowledge", "gennari1989models")`
 #'
 #' @export
 #' @template seealso_learner

@@ -34,7 +34,7 @@ msr("clust.davies_bouldin")
 }
 
 \references{
-Davies, L D, Bouldin, W D (1979).
+Davies DL, Bouldin DW (1979).
 \dQuote{A cluster separation measure.}
 \emph{IEEE Transactions on Pattern Analysis and Machine Intelligence}, \bold{PAMI-1}(2), 224--227.
 \doi{10.1109/TPAMI.1979.4766909}.

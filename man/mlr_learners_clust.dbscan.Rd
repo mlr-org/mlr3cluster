@@ -55,9 +55,9 @@ Hahsler M, Piekenbrock M, Doran D (2019).
 \emph{Journal of Statistical Software}, \bold{91}(1), 1--30.
 \doi{10.18637/jss.v091.i01}.
 
-Ester, Martin, Kriegel, Hans-Peter, Sander, Jörg, Xu, Xiaowei, others (1996).
+Ester M, Kriegel H, Sander J, Xu X (1996).
 \dQuote{A density-based algorithm for discovering clusters in large spatial databases with noise.}
-In \emph{kdd}, volume 96 number 34, 226--231.
+In \emph{Proceedings of the Second International Conference on Knowledge Discovery and Data Mining}, 226--231.
 }
 \seealso{
 \itemize{

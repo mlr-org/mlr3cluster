@@ -53,7 +53,7 @@ print(learner)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Birant, Derya, Kut, Alp (2007).
+Birant D, Kut A (2007).
 \dQuote{ST-DBSCAN: An algorithm for clustering spatial-temporal data.}
 \emph{Data & Knowledge Engineering}, \bold{60}(1), 208--221.
 \doi{10.1016/j.datak.2006.01.013}.

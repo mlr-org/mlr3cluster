@@ -97,12 +97,12 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Kohonen, Teuvo (1990).
+Kohonen T (1990).
 \dQuote{The self-organizing map.}
 \emph{Proceedings of the IEEE}, \bold{78}(9), 1464--1480.
 \doi{10.1109/5.58325}.
 
-Wehrens, Ron, Kruisselbrink, Johannes (2018).
+Wehrens R, Kruisselbrink J (2018).
 \dQuote{Flexible self-organizing maps in kohonen 3.0.}
 \emph{Journal of Statistical Software}, \bold{87}(7), 1--18.
 \doi{10.18637/jss.v087.i07}.

@@ -41,7 +41,7 @@ msr("clust.silhouette")
 }
 
 \references{
-Rousseeuw, J P (1987).
+Rousseeuw PJ (1987).
 \dQuote{Silhouettes: A graphical aid to the interpretation and validation of cluster analysis.}
 \emph{Journal of Computational and Applied Mathematics}, \bold{20}, 53--65.
 \doi{10.1016/0377-0427(87)90125-7}.

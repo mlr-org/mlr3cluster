@@ -13,7 +13,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("witten2002data", "hochbaum1985best")`
+#' `r format_bib("witten2005data", "hochbaum1985best")`
 #'
 #' @export
 #' @template seealso_learner

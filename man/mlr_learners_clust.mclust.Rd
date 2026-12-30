@@ -84,13 +84,20 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Scrucca, Luca, Fop, Michael, Murphy, Brendan T, Raftery, E A (2016).
-\dQuote{mclust 5: clustering, classification and density estimation using Gaussian finite mixture models.}
-\emph{The R journal}, \bold{8}(1), 289.
+Scrucca L, Fraley C, Murphy TB, Raftery AE (2023).
+\emph{Model-Based Clustering, Classification, and Density Estimation Using mclust in R}.
+Chapman and Hall/CRC.
+\doi{10.1201/9781003277965}.
 
-Fraley, Chris, Raftery, E A (2002).
+Scrucca L, Fop M, Murphy TB, Raftery AE (2016).
+\dQuote{mclust 5: clustering, classification and density estimation using Gaussian finite mixture models.}
+\emph{The R journal}, \bold{8}(1), 289--317.
+\doi{10.32614/RJ-2016-021}.
+
+Fraley C, Raftery AE (2002).
 \dQuote{Model-based clustering, discriminant analysis, and density estimation.}
 \emph{Journal of the American statistical Association}, \bold{97}(458), 611--631.
+\doi{10.1198/016214502760047131}.
 }
 \seealso{
 \itemize{

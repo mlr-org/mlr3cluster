@@ -68,13 +68,15 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Dimitriadou, Evgenia, Hornik, Kurt, Leisch, Friedrich, Meyer, David, Weingessel, Andreas (2008).
-\dQuote{Misc functions of the Department of Statistics (e1071), TU Wien.}
-\emph{R package}, \bold{1}, 5--24.
+Meyer D, Dimitriadou E, Hornik K, Weingessel A, Leisch F (2025).
+\emph{e1071: Misc Functions of the Department of Statistics, Probability Theory Group (Formerly: E1071), TU Wien}.
+\doi{10.32614/CRAN.package.e1071}.
+R package version 1.7-17.
 
-Bezdek, C J (2013).
-\emph{Pattern recognition with fuzzy objective function algorithms}.
-Springer Science & Business Media.
+Bezdek JC (1981).
+\emph{Pattern Recognition with Fuzzy Objective Function Algorithms}.
+Plenum Press, New York.
+\doi{10.1007/978-1-4757-0450-1}.
 }
 \seealso{
 \itemize{

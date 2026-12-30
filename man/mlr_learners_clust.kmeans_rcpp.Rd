@@ -69,16 +69,17 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Hartigan, A J, Wong, A M (1979).
+Hartigan JA, Wong MA (1979).
 \dQuote{Algorithm AS 136: A K-means clustering algorithm.}
 \emph{Journal of the Royal Statistical Society. Series C (Applied Statistics)}, \bold{28}(1), 100--108.
 \doi{10.2307/2346830}.
 
-Lloyd, P S (1982).
+Lloyd SP (1982).
 \dQuote{Least squares quantization in PCM.}
 \emph{IEEE Transactions on Information Theory}, \bold{28}(2), 129--137.
+\doi{10.1109/TIT.1982.1056489}.
 
-Arthur, David, Vassilvitskii, Sergei (2007).
+Arthur D, Vassilvitskii S (2007).
 \dQuote{k-means++: the advantages of careful seeding.}
 In \emph{Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms}, 1027--1035.
 }

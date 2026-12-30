@@ -64,17 +64,19 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Witten, H I, Frank, Eibe (2002).
-\dQuote{Data mining: practical machine learning tools and techniques with Java implementations.}
-\emph{Acm Sigmod Record}, \bold{31}(1), 76--77.
+Witten IH, Frank E (2005).
+\emph{Data Mining: Practical Machine Learning Tools and Techniques}, 2nd edition.
+Morgan Kaufmann, San Francisco.
 
-Fisher, H D (1987).
+Fisher DH (1987).
 \dQuote{Knowledge acquisition via incremental conceptual clustering.}
-\emph{Machine learning}, \bold{2}, 139--172.
+\emph{Machine learning}, \bold{2}(2), 139--172.
+\doi{10.1007/BF00114265}.
 
-Gennari, H J, Langley, Pat, Fisher, Doug (1989).
+Gennari JH, Langley P, Fisher D (1989).
 \dQuote{Models of incremental concept formation.}
 \emph{Artificial intelligence}, \bold{40}(1-3), 11--61.
+\doi{10.1016/0004-3702(89)90046-5}.
 }
 \seealso{
 \itemize{

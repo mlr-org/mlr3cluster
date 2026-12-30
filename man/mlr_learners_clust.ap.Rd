@@ -74,13 +74,15 @@ print(learner)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Bodenhofer, Ulrich, Kothmeier, Andreas, Hochreiter, Sepp (2011).
+Bodenhofer U, Kothmeier A, Hochreiter S (2011).
 \dQuote{APCluster: an R package for affinity propagation clustering.}
 \emph{Bioinformatics}, \bold{27}(17), 2463--2464.
+\doi{10.1093/bioinformatics/btr406}.
 
-Frey, J B, Dueck, Delbert (2007).
+Frey BJ, Dueck D (2007).
 \dQuote{Clustering by passing messages between data points.}
 \emph{science}, \bold{315}(5814), 972--976.
+\doi{10.1126/science.1136800}.
 }
 \seealso{
 \itemize{

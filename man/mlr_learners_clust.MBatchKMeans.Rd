@@ -73,9 +73,10 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Sculley, David (2010).
+Sculley D (2010).
 \dQuote{Web-scale k-means clustering.}
 In \emph{Proceedings of the 19th international conference on World wide web}, 1177--1178.
+\doi{10.1145/1772690.1772862}.
 }
 \seealso{
 \itemize{

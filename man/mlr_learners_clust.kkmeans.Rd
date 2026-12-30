@@ -83,13 +83,15 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Karatzoglou, Alexandros, Smola, Alexandros, Hornik, Kurt, Zeileis, Achim (2004).
-\dQuote{kernlab-an S4 package for kernel methods in R.}
-\emph{Journal of statistical software}, \bold{11}, 1--20.
+Karatzoglou A, Smola A, Hornik K, Zeileis A (2004).
+\dQuote{kernlab -- an S4 package for kernel methods in R.}
+\emph{Journal of statistical software}, \bold{11}(9), 1--20.
+\doi{10.18637/jss.v011.i09}.
 
-Dhillon, S I, Guan, Yuqiang, Kulis, Brian (2004).
-\emph{A unified view of kernel k-means, spectral clustering and graph cuts}.
-Citeseer.
+Dhillon IS, Guan Y, Kulis B (2004).
+\dQuote{A unified view of kernel k-means, spectral clustering and graph cuts.}
+Technical Report TR-04-25, University of Texas at Austin, Department of Computer Sciences.
+\url{https://people.bu.edu/bkulis/pubs/spectral_techreport.pdf}.
 }
 \seealso{
 \itemize{

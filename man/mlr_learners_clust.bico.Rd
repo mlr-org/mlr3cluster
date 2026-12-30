@@ -63,10 +63,11 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Fichtenberger, Hendrik, Gille, Marc, Schmidt, Melanie, Schwiegelshohn, Chris, Sohler, Christian (2013).
+Fichtenberger H, Gille M, Schmidt M, Schwiegelshohn C, Sohler C (2013).
 \dQuote{BICO: BIRCH Meets Coresets for k-Means Clustering.}
 In \emph{Algorithms--ESA 2013: 21st Annual European Symposium, Sophia Antipolis, France, September 2-4, 2013. Proceedings 21}, 481--492.
 Springer.
+\doi{10.1007/978-3-642-40450-4_41}.
 
 Hahsler M, Bolaños M, Forrest J (2017).
 \dQuote{Introduction to stream: An Extensible Framework for Data Stream Clustering Research with R.}

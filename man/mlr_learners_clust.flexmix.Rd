@@ -81,12 +81,12 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Leisch, Friedrich (2004).
+Leisch F (2004).
 \dQuote{FlexMix: A General Framework for Finite Mixture Models and Latent Class Regression in R.}
 \emph{Journal of Statistical Software}, \bold{11}(8), 1--18.
 \doi{10.18637/jss.v011.i08}.
 
-Grün, Bettina, Leisch, Friedrich (2008).
+Grün B, Leisch F (2008).
 \dQuote{FlexMix Version 2: Finite Mixtures with Concomitant Variables and Varying and Constant Parameters.}
 \emph{Journal of Statistical Software}, \bold{28}(4), 1--35.
 \doi{10.18637/jss.v028.i04}.

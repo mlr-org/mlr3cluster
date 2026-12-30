@@ -13,7 +13,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("witten2002data", "forgy1965cluster", "lloyd1982least", "macqueen1967some")`
+#' `r format_bib("witten2005data", "forgy1965cluster", "lloyd1982least", "macqueen1967some")`
 #'
 #' @export
 #' @template seealso_learner

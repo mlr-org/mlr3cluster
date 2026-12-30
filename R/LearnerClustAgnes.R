@@ -29,7 +29,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("kaufman2009finding")`
+#' `r format_bib("kaufman1990finding")`
 #'
 #' @export
 #' @template seealso_learner

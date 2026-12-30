@@ -85,48 +85,54 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Becker, A R, Chambers, M J, Wilks, R A (1988).
+Becker RA, Chambers JM, Wilks AR (1988).
 \emph{The New S Language}.
 Wadsworth & Brooks/Cole.
 
-Everitt, S B (1974).
+Everitt BS (1974).
 \emph{Cluster Analysis}.
 Heinemann Educational Books.
 
-Hartigan, A J (1975).
+Hartigan JA (1975).
 \emph{Clustering Algorithms}.
 John Wiley & Sons.
 
-Sneath, HA P, Sokal, R R (1973).
+Sneath PHA, Sokal RR (1973).
 \emph{Numerical Taxonomy}.
 Freeman.
 
-Anderberg, R M (1973).
+Anderberg MR (1973).
 \emph{Cluster Analysis for Applications}.
 Academic Press.
 
-Gordon, David A (1999).
-\emph{Classification}, 2 edition.
+Gordon AD (1999).
+\emph{Classification}, 2nd edition.
 Chapman and Hall / CRC.
+\doi{10.1201/9780367805302}.
 
-Murtagh, Fionn (1985).
+Murtagh F (1985).
 \dQuote{Multidimensional Clustering Algorithms.}
 In \emph{COMPSTAT Lectures 4}.
 Physica-Verlag.
 
-McQuitty, L L (1966).
+McQuitty LL (1966).
 \dQuote{Similarity Analysis by Reciprocal Pairs for Discrete and Continuous Data.}
 \emph{Educational and Psychological Measurement}, \bold{26}(4), 825--831.
 \doi{10.1177/001316446602600402}.
 
-Legendre, Pierre, Legendre, Louis (2012).
-\emph{Numerical Ecology}, 3 edition.
+Legendre P, Legendre L (2012).
+\emph{Numerical Ecology}, 3rd edition.
 Elsevier Science BV.
 
-Murtagh, Fionn, Legendre, Pierre (2014).
+Murtagh F, Legendre P (2014).
 \dQuote{Ward's Hierarchical Agglomerative Clustering Method: Which Algorithms Implement Ward's Criterion?}
-\emph{Journal of Classification}, \bold{31}, 274--295.
+\emph{Journal of Classification}, \bold{31}(3), 274--295.
 \doi{10.1007/s00357-014-9161-z}.
+
+Ward JH (1963).
+\dQuote{Hierarchical Grouping to Optimize an Objective Function.}
+\emph{Journal of the American Statistical Association}, \bold{58}(301), 236--244.
+\doi{10.1080/01621459.1963.10500845}.
 }
 \seealso{
 \itemize{

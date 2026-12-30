@@ -77,12 +77,12 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Gagolewski, Marek, Bartoszuk, Maciej, Cena, Anna (2016).
+Gagolewski M, Bartoszuk M, Cena A (2016).
 \dQuote{Genie: A new, fast, and outlier-resistant hierarchical clustering algorithm.}
 \emph{Information Sciences}, \bold{363}, 8--23.
 \doi{10.1016/j.ins.2016.05.003}.
 
-Gagolewski, Marek (2021).
+Gagolewski M (2021).
 \dQuote{genieclust: Fast and robust hierarchical clustering.}
 \emph{SoftwareX}, \bold{15}, 100722.
 \doi{10.1016/j.softx.2021.100722}.

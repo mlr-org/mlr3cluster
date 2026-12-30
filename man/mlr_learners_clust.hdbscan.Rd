@@ -67,10 +67,11 @@ Hahsler M, Piekenbrock M, Doran D (2019).
 \emph{Journal of Statistical Software}, \bold{91}(1), 1--30.
 \doi{10.18637/jss.v091.i01}.
 
-Campello, JGB R, Moulavi, Davoud, Sander, Jörg (2013).
+Campello RJGB, Moulavi D, Sander J (2013).
 \dQuote{Density-based clustering based on hierarchical density estimates.}
 In \emph{Pacific-Asia conference on knowledge discovery and data mining}, 160--172.
 Springer.
+\doi{10.1007/978-3-642-37456-2_14}.
 }
 \seealso{
 \itemize{

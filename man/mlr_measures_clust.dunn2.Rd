@@ -36,7 +36,7 @@ msr("clust.dunn2")
 }
 
 \references{
-Dunn, C J (1974).
+Dunn JC (1974).
 \dQuote{Well-separated clusters and optimal fuzzy partitions.}
 \emph{Journal of Cybernetics}, \bold{4}(1), 95--104.
 \doi{10.1080/01969727408546059}.

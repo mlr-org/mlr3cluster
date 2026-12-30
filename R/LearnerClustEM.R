@@ -14,7 +14,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("witten2002data", "dempster1977maximum")`
+#' `r format_bib("witten2005data", "dempster1977maximum")`
 #'
 #' @export
 #' @template seealso_learner

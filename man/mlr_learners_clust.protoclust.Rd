@@ -78,9 +78,10 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Bien, Jacob, Tibshirani, Robert (2011).
+Bien J, Tibshirani R (2011).
 \dQuote{Hierarchical Clustering with Prototypes via Minimax Linkage.}
 \emph{Journal of the American Statistical Association}, \bold{106}(495), 1075--1084.
+\doi{10.1198/jasa.2011.tm10183}.
 }
 \seealso{
 \itemize{

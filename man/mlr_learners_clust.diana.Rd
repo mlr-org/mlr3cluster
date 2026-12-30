@@ -94,9 +94,10 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Kaufman, Leonard, Rousseeuw, J P (2009).
-\emph{Finding groups in data: an introduction to cluster analysis}.
+Kaufman L, Rousseeuw PJ (1990).
+\emph{Finding Groups in Data: An Introduction to Cluster Analysis}.
 John Wiley & Sons.
+\doi{10.1002/9780470316801}.
 }
 \seealso{
 \itemize{

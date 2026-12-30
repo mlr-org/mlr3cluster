@@ -11,7 +11,7 @@
 #' @template task
 #'
 #' @references
-#' `r format_bib("berry1979inter")`
+#' `r format_bib("mcneil1977interactive")`
 #'
 #' @template seealso_task
 NULL

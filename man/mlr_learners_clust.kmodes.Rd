@@ -77,9 +77,9 @@ prediction = learner$predict(task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Huang, Zhexue (1997).
+Huang Z (1997).
 \dQuote{A Fast Clustering Algorithm to Cluster Very Large Categorical Data Sets in Data Mining.}
-In \emph{Data Mining: Techniques and Applications}, 21--34.
+In \emph{KDD: Techniques and Applications}, 21--34.
 }
 \seealso{
 \itemize{

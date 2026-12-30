@@ -46,13 +46,15 @@ print(learner)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Zhang, Tian, Ramakrishnan, Raghu, Livny, Miron (1996).
+Zhang T, Ramakrishnan R, Livny M (1996).
 \dQuote{BIRCH: An Efficient Data Clustering Method for Very Large Databases.}
 \emph{ACM sigmod record}, \bold{25}(2), 103--114.
+\doi{10.1145/235968.233324}.
 
-Zhang, Tian, Ramakrishnan, Raghu, Livny, Miron (1997).
+Zhang T, Ramakrishnan R, Livny M (1997).
 \dQuote{BIRCH: A new data clustering algorithm and its applications.}
-\emph{Data Mining and Knowledge Discovery}, \bold{1}, 141--182.
+\emph{Data Mining and Knowledge Discovery}, \bold{1}(2), 141--182.
+\doi{10.1023/A:1009783824328}.
 
 Hahsler M, Bolaños M, Forrest J (2017).
 \dQuote{Introduction to stream: An Extensible Framework for Data Stream Clustering Research with R.}

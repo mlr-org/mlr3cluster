@@ -23,7 +23,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("scrucca2016mclust", "fraley2002model")`
+#' `r format_bib("scrucca2023mclust", "scrucca2016mclust", "fraley2002model")`
 #'
 #' @export
 #' @template seealso_learner

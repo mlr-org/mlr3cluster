@@ -21,7 +21,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("kaufman2009finding", "schubert2019faster")`
+#' `r format_bib("kaufman1990finding", "schubert2019faster", "schubert2021fast")`
 #'
 #' @export
 #' @template seealso_learner

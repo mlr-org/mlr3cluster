@@ -24,7 +24,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("reynolds2006clustering", "schubert2019faster")`
+#' `r format_bib("reynolds2006clustering", "schubert2019faster", "schubert2021fast")`
 #'
 #' @export
 #' @template seealso_learner

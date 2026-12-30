@@ -14,7 +14,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("dimitriadou2008misc", "bezdek2013pattern")`
+#' `r format_bib("meyer2025e1071", "bezdek1981pattern")`
 #'
 #' @export
 #' @template seealso_learner

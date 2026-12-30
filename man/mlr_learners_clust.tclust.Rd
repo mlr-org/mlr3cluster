@@ -101,12 +101,12 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-García-Escudero, A L, Gordaliza, Alfonso, Matrán, Carlos, Mayo-Iscar, Agustín (2008).
+García-Escudero LA, Gordaliza A, Matrán C, Mayo-Iscar A (2008).
 \dQuote{A general trimming approach to robust cluster analysis.}
 \emph{The Annals of Statistics}, \bold{36}(3), 1324--1345.
 \doi{10.1214/07-AOS515}.
 
-Fritz, Heinrich, García-Escudero, A L, Mayo-Iscar, Agustín (2012).
+Fritz H, García-Escudero LA, Mayo-Iscar A (2012).
 \dQuote{tclust: An R package for a trimming approach to cluster analysis.}
 \emph{Journal of Statistical Software}, \bold{47}(12), 1--26.
 \doi{10.18637/jss.v047.i12}.

@@ -26,7 +26,7 @@
 #' @template learner
 #'
 #' @references
-#' `r format_bib("witten2002data", "pelleg2000x")`
+#' `r format_bib("witten2005data", "pelleg2000x")`
 #'
 #' @export
 #' @template seealso_learner

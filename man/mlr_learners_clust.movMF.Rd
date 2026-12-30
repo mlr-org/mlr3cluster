@@ -75,11 +75,11 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Banerjee, Arindam, Dhillon, S I, Ghosh, Joydeep, Sra, Suvrit (2005).
+Banerjee A, Dhillon IS, Ghosh J, Sra S (2005).
 \dQuote{Clustering on the Unit Hypersphere using von Mises-Fisher Distributions.}
 \emph{Journal of Machine Learning Research}, \bold{6}(46), 1345--1382.
 
-Hornik, Kurt, Grün, Bettina (2014).
+Hornik K, Grün B (2014).
 \dQuote{movMF: An R Package for Fitting Mixtures of von Mises-Fisher Distributions.}
 \emph{Journal of Statistical Software}, \bold{58}(10), 1--31.
 \doi{10.18637/jss.v058.i10}.

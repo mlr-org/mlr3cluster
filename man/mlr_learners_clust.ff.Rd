@@ -62,13 +62,14 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Witten, H I, Frank, Eibe (2002).
-\dQuote{Data mining: practical machine learning tools and techniques with Java implementations.}
-\emph{Acm Sigmod Record}, \bold{31}(1), 76--77.
+Witten IH, Frank E (2005).
+\emph{Data Mining: Practical Machine Learning Tools and Techniques}, 2nd edition.
+Morgan Kaufmann, San Francisco.
 
-Hochbaum, S D, Shmoys, B D (1985).
+Hochbaum DS, Shmoys DB (1985).
 \dQuote{A best possible heuristic for the k-center problem.}
 \emph{Mathematics of operations research}, \bold{10}(2), 180--184.
+\doi{10.1287/moor.10.2.180}.
 }
 \seealso{
 \itemize{

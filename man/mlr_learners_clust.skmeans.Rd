@@ -74,12 +74,12 @@ prediction$score(task = task)
 \dontshow{\}) # examplesIf}
 }
 \references{
-Dhillon, S I, Modha, S D (2001).
+Dhillon IS, Modha DS (2001).
 \dQuote{Concept decompositions for large sparse text data using clustering.}
-\emph{Machine Learning}, \bold{42}(1), 143--175.
+\emph{Machine Learning}, \bold{42}(1-2), 143--175.
 \doi{10.1023/A:1007612920971}.
 
-Hornik, Kurt, Feinerer, Ingo, Kober, Martin, Buchta, Christian (2012).
+Hornik K, Feinerer I, Kober M, Buchta C (2012).
 \dQuote{Spherical k-Means Clustering.}
 \emph{Journal of Statistical Software}, \bold{50}(10), 1--22.
 \doi{10.18637/jss.v050.i10}.
