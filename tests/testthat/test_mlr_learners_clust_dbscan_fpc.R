@@ -62,3 +62,10 @@ test_that("Learner properties are respected", {
     expect_prediction_clust(p, learner)
   }
 })
+
+test_that("predicting works when all training observations are noise", {
+  task = tsk("usarrests")
+  learner = lrn("clust.dbscan_fpc", eps = 0.01)$train(task)
+  expect_identical(learner$assignments, integer(task$nrow))
+  expect_identical(learner$predict(task)$partition, integer(task$nrow))
+})

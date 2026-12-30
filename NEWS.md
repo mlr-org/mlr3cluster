@@ -1,6 +1,7 @@
 # mlr3cluster (development version)
 
 * New measure `clust.dbcv` computes the density-based clustering validation index with `dbscan::dbcv()`, which suits density-based learners because it does not favor convex clusters and treats cluster 0 as noise.
+* `clust.dbscan`, `clust.dbscan_fpc`, `clust.hdbscan`, `clust.optics`, and `clust.stdbscan` now predict noise when all training observations are noise, instead of raising an error.
 
 # mlr3cluster 0.8.0
 

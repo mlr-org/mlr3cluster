@@ -76,6 +76,9 @@ LearnerClustDBSCANfpc = R6Class(
     },
 
     .predict = function(task) {
+      if (all(self$model$model$cluster == 0L)) {
+        return(list(partition = integer(task$nrow)))
+      }
       if (is.null(self$model$model$isseed)) {
         error_config("Predicting requires seed points, train with `seeds = TRUE`.")
       }

@@ -70,3 +70,10 @@ test_that("task without exactly 3 features errors", {
   learner = lrn("clust.stdbscan", eps_spatial = 1, eps_temporal = 10, min_pts = 2L)
   expect_snapshot(learner$train(tsk("usarrests")), error = TRUE)
 })
+
+test_that("predicting works when all training observations are noise", {
+  task = as_task_clust(data.table(x = c(0, 10, 20), y = c(0, 10, 20), z = c(0, 10, 20)))
+  learner = lrn("clust.stdbscan", eps_spatial = 1, eps_temporal = 1, min_pts = 2L)$train(task)
+  expect_identical(learner$assignments, integer(task$nrow))
+  expect_identical(learner$predict(task)$partition, integer(task$nrow))
+})

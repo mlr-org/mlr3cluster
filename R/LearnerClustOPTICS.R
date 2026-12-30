@@ -80,6 +80,9 @@ LearnerClustOPTICS = R6Class(
     },
 
     .predict = function(task) {
+      if (all(self$model$model$cluster == 0L)) {
+        return(list(partition = integer(task$nrow)))
+      }
       partition = invoke(
         predict,
         self$model$model,
