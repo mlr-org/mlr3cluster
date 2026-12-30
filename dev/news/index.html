@@ -57,7 +57,7 @@
 <div class="section level3">
 <h3 id="new-features-development-version">New features<a class="anchor" aria-label="anchor" href="#new-features-development-version"></a></h3>
 <ul><li>
-<code>clust.cmeans</code>, <code>clust.dbscan</code>, <code>clust.skmeans</code>, and <code>clust.stdbscan</code> now support observation weights from the task, which are subset correctly during resampling.</li>
+<code>clust.cmeans</code>, <code>clust.dbscan</code>, <code>clust.skmeans</code>, and <code>clust.stdbscan</code> now support observation weights via the <code>weights_learner</code> column role of the task.</li>
 <li>New measure <code>clust.dbcv</code> computes the density-based clustering validation index with <code><a href="https://michael.hahsler.net/dbscan/reference/dbcv.html" class="external-link">dbscan::dbcv()</a></code>, which suits density-based learners because it does not favor convex clusters and treats cluster 0 as noise.</li>
 </ul></div>
 <div class="section level3">

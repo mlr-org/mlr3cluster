@@ -12,8 +12,8 @@
 ### New features
 
 - `clust.cmeans`, `clust.dbscan`, `clust.skmeans`, and `clust.stdbscan`
-  now support observation weights from the task, which are subset
-  correctly during resampling.
+  now support observation weights via the `weights_learner` column role
+  of the task.
 - New measure `clust.dbcv` computes the density-based clustering
   validation index with
   [`dbscan::dbcv()`](https://michael.hahsler.net/dbscan/reference/dbcv.html),
